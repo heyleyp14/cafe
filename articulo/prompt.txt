@@ -1,0 +1,62 @@
+Word está instalado, así que puedo usarlo para convertir y verificar. Instalo python-docx para leer y llenar las plantillas.
+
+Ahora la checklist y la plantilla .doc (la convierto a .docx con Word).
+
+El artículo v2 ya está en orden; ahora busco los datos de autoras, docente, grupo, fechas y ORCID en los demás documentos, empezando por el del Tecnura.
+
+Ya tengo lo necesario. Antes de armar el artículo con la plantilla de la revista reviso cómo está construida por dentro (secciones a dos columnas, estilos de títulos, nota al pie y biografías).
+
+Ya tengo la estructura de la plantilla; para los tres revisores propongo investigadores colombianos de la revisión, y estoy consultando OpenAlex para verificar sus afiliaciones y ORCID.
+
+Encontré afiliaciones y ORCID verificados para tres revisores (Diego Renza, Jorge L. Aroca-Trujillo y Ernesto Moya-Albor). Ahora armo el artículo con la plantilla de la revista.
+
+Generado (49 artículos + la referencia de la IA). Lo exporto a PDF con Word para revisarlo visualmente.
+
+Dos ajustes: los DOI de las referencias salieron vacíos (en el original están dentro de hipervínculos) y quiero que las tablas no se partan entre columnas. Corrijo y regenero.
+
+El artículo quedó bien (7 páginas, 49 DOI más la referencia de la IA). Ahora reviso cómo están hechas las casillas de la carta de originalidad para llenarla.
+
+Ahora completo los otros cinco formatos, dejando en amarillo lo que no figura en los documentos del proyecto para que ustedes lo llenen.
+
+Ahora los reviso todos renderizados con Word para confirmar que se ven bien.
+
+Mientras Word termina de exportar, compruebo el contenido de los formularios leyéndolos directamente.
+
+Hay una instancia oculta de Word que abrió mi intento anterior y quedó colgada. No tiene ventana ni documentos del usuario, así que la cierro y repito la exportación.
+
+Me pidieron no cerrar el proceso de Word, así que lo dejé así. Ya verifiqué el contenido de los formularios; corrijo el revisor 1 quitando «Renza Torres», porque OpenAlex solo confirma «Diego Renza».
+
+La Word colgada tiene bloqueada la carta (que ya está bien). Corrijo el nombre directamente en la ficha del autor.
+
+Sí, te entendí. Creé la carpeta [Documentos_Revista_Entre_Ciencia_e_Ingenieria](.) dentro de `Revista` con los 6 documentos, armados con la información del proyecto. Las 6 plantillas originales no las toqué.
+
+| Archivo | Qué tiene |
+|---|---|
+| [1_Articulo_Revision_Sistematica_BioCafe.docx](1_Articulo_Revision_Sistematica_BioCafe.docx) | La revisión sistemática (versión v2) pasada a la plantilla de la revista: dos columnas, título en español e inglés, resumen y abstract de máximo 150 palabras, palabras clave en orden alfabético, nota al pie con el proyecto y las autoras, las 4 figuras, las tablas, referencias IEEE y biografías. Lo revisé exportado a PDF y son 7 páginas. |
+| [2_Carta_de_Originalidad.docx](2_Carta_de_Originalidad.docx) | Fecha y ciudad, la casilla de uso de IA marcada en **SÍ** con la herramienta y las secciones donde se usó, y la firma de Heyley como representante de las autoras. |
+| [3_Declaratoria_Contribuciones_Autores.docx](3_Declaratoria_Contribuciones_Autores.docx) | Los aportes de cada autora según la taxonomía CRediT. **Es una propuesta mía; ajústenla a lo que hizo cada una.** |
+| [4_Ficha_del_Autor.docx](4_Ficha_del_Autor.docx) | Las 2 autoras, el tipo de artículo (revisión), el área según Minciencias, el proyecto y los 3 revisores. |
+| [5_Ficha_del_Proyecto.docx](5_Ficha_del_Proyecto.docx) | Todos los campos, con un resumen de 97 palabras. |
+| [6_CheckList_..._verificado.docx](6_CheckList_Recomendaciones_Editoriales_verificado.docx) | Cada punto de la lista marcado como cumplido o pendiente, con una nota. |
+
+**Arreglos que le hice al artículo:**
+- Las referencias ahora siguen el orden en que aparecen en el texto, como pide la plantilla.
+- Quité la referencia [41], que era la misma que la [6].
+- Las referencias [47] y [49] estaban en la lista pero nunca se citaban; ahora sí se citan.
+- Había una oración repetida en la sección del minador y la roya; la quité.
+- Agregué la referencia de la IA, que la revista exige.
+
+**Lo que tienen que completar ustedes (resaltado en amarillo):**
+- Nombre del grupo de investigación.
+- ORCID, celular y foto tipo documento de cada autora.
+- Fechas exactas de inicio y fin del proyecto (puse agosto a noviembre de 2026 como aproximación).
+- De los revisores: correo, título y Google Scholar. El nombre, la universidad y el ORCID de cada uno los saqué de OpenAlex, una base de datos académica pública:
+  - Diego Renza, de la Universidad Militar Nueva Granada.
+  - Jorge L. Aroca-Trujillo, de la Escuela Colombiana de Ingeniería.
+  - Ernesto Moya-Albor, de la Universidad Panamericana (México).
+- Citar algún artículo de ediciones anteriores de la revista (la lista de chequeo lo recomienda).
+- Confirmar el texto sobre el uso de IA en la carta de originalidad.
+
+**Cosas que debes saber:**
+- **El conteo de artículos no cuadra.** El texto, el resumen y la figura 1 dicen 50 artículos, pero sin el duplicado quedan 49. La figura 1 es una imagen, así que si cambian el número también hay que corregirla ahí.
+- **Los formatos 2 a 6 no los vi como página impresa.** Comprobé su contenido leyendo el texto, pero no pude exportarlos a PDF. Quedó abierta una ventana oculta de Word que inicié yo y que se colgó; no tenía permiso para cerrarla. Cierren Word o reinicien el equipo y ábranlos para revisar cómo se ven antes de enviarlos.

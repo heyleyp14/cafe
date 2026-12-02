@@ -1,0 +1,1285 @@
+{
+ "talhinhas2017": {
+  "tipo": "articulo",
+  "doi": "10.1111/mpp.12512",
+  "titulo": "The coffee leaf rust pathogen Hemileia vastatrix: one and a half centuries around the tropics",
+  "autores": [
+   {
+    "family": "Talhinhas",
+    "given": "Pedro"
+   },
+   {
+    "family": "Batista",
+    "given": "Dora"
+   },
+   {
+    "family": "Diniz",
+    "given": "Inês"
+   },
+   {
+    "family": "Vieira",
+    "given": "Ana"
+   },
+   {
+    "family": "Silva",
+    "given": "Diogo N."
+   },
+   {
+    "family": "Loureiro",
+    "given": "Andreia"
+   },
+   {
+    "family": "Tavares",
+    "given": "Sílvia"
+   },
+   {
+    "family": "Pereira",
+    "given": "Ana Paula"
+   },
+   {
+    "family": "Azinheira",
+    "given": "Helena G."
+   },
+   {
+    "family": "Guerra‐Guimarães",
+    "given": "Leonor"
+   },
+   {
+    "family": "Várzea",
+    "given": "Vítor"
+   },
+   {
+    "family": "Silva",
+    "given": "Maria do Céu"
+   }
+  ],
+  "contenedor": "Molecular Plant Pathology",
+  "editorial": "Wiley",
+  "anio": 2017,
+  "volumen": "18",
+  "numero": "8",
+  "paginas": "1039-1051",
+  "articulo": "",
+  "url": "https://doi.org/10.1111/mpp.12512"
+ },
+ "avelino2015": {
+  "tipo": "articulo",
+  "doi": "10.1007/s12571-015-0446-9",
+  "titulo": "The coffee rust crises in Colombia and Central America (2008–2013): impacts, plausible causes and proposed solutions",
+  "autores": [
+   {
+    "family": "Avelino",
+    "given": "Jacques"
+   },
+   {
+    "family": "Cristancho",
+    "given": "Marco"
+   },
+   {
+    "family": "Georgiou",
+    "given": "Selena"
+   },
+   {
+    "family": "Imbach",
+    "given": "Pablo"
+   },
+   {
+    "family": "Aguilar",
+    "given": "Lorena"
+   },
+   {
+    "family": "Bornemann",
+    "given": "Gustavo"
+   },
+   {
+    "family": "Läderach",
+    "given": "Peter"
+   },
+   {
+    "family": "Anzueto",
+    "given": "Francisco"
+   },
+   {
+    "family": "Hruska",
+    "given": "Allan J."
+   },
+   {
+    "family": "Morales",
+    "given": "Carmen"
+   }
+  ],
+  "contenedor": "Food Security",
+  "editorial": "Springer Science and Business Media LLC",
+  "anio": 2015,
+  "volumen": "7",
+  "numero": "2",
+  "paginas": "303-321",
+  "articulo": "",
+  "url": "https://doi.org/10.1007/s12571-015-0446-9"
+ },
+ "ramirez2021": {
+  "tipo": "articulo",
+  "doi": "10.15517/rac.v45i2.47775",
+  "titulo": "Manejo del minador de la hoja (Leucoptera coffeella) en el cultivo de café en Costa Rica",
+  "autores": [
+   {
+    "family": "Ramírez Valerio",
+    "given": "Daniel"
+   },
+   {
+    "family": "García Jiménez",
+    "given": "Fiorella"
+   }
+  ],
+  "contenedor": "Agronomía Costarricense",
+  "editorial": "Universidad de Costa Rica",
+  "anio": 2021,
+  "volumen": "45",
+  "numero": "2",
+  "paginas": "",
+  "articulo": "",
+  "url": "https://doi.org/10.15517/rac.v45i2.47775"
+ },
+ "tuelher2014": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.cropro.2013.09.011",
+  "titulo": "Toxicity of organic-coffee-approved products to the southern red mite Oligonychus ilicis and to its predator Iphiseiodes zuluagai",
+  "autores": [
+   {
+    "family": "Tuelher",
+    "given": "Edmar S."
+   },
+   {
+    "family": "Venzon",
+    "given": "Madelaine"
+   },
+   {
+    "family": "Guedes",
+    "given": "Raul Narciso C."
+   },
+   {
+    "family": "Pallini",
+    "given": "Angelo"
+   }
+  ],
+  "contenedor": "Crop Protection",
+  "editorial": "Elsevier BV",
+  "anio": 2014,
+  "volumen": "55",
+  "numero": "",
+  "paginas": "28-34",
+  "articulo": "",
+  "url": "https://doi.org/10.1016/j.cropro.2013.09.011"
+ },
+ "aristizabal2022": {
+  "tipo": "articulo",
+  "doi": "10.3390/agronomy12051134",
+  "titulo": "Monitoring Coffee Leaf Rust (Hemileia vastatrix) on Commercial Coffee Farms in Hawaii: Early Insights from the First Year of Disease Incursion",
+  "autores": [
+   {
+    "family": "Aristizábal",
+    "given": "Luis F."
+   },
+   {
+    "family": "Johnson",
+    "given": "Melissa A."
+   }
+  ],
+  "contenedor": "Agronomy",
+  "editorial": "MDPI AG",
+  "anio": 2022,
+  "volumen": "12",
+  "numero": "5",
+  "paginas": "1134",
+  "articulo": "",
+  "url": "https://doi.org/10.3390/agronomy12051134"
+ },
+ "mohanty2016": {
+  "tipo": "articulo",
+  "doi": "10.3389/fpls.2016.01419",
+  "titulo": "Using Deep Learning for Image-Based Plant Disease Detection",
+  "autores": [
+   {
+    "family": "Mohanty",
+    "given": "Sharada P."
+   },
+   {
+    "family": "Hughes",
+    "given": "David P."
+   },
+   {
+    "family": "Salathé",
+    "given": "Marcel"
+   }
+  ],
+  "contenedor": "Frontiers in Plant Science",
+  "editorial": "Frontiers Media SA",
+  "anio": 2016,
+  "volumen": "7",
+  "numero": "",
+  "paginas": "",
+  "articulo": "1419",
+  "url": "https://doi.org/10.3389/fpls.2016.01419"
+ },
+ "ferentinos2018": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.compag.2018.01.009",
+  "titulo": "Deep learning models for plant disease detection and diagnosis",
+  "autores": [
+   {
+    "family": "Ferentinos",
+    "given": "Konstantinos P."
+   }
+  ],
+  "contenedor": "Computers and Electronics in Agriculture",
+  "editorial": "Elsevier BV",
+  "anio": 2018,
+  "volumen": "145",
+  "numero": "",
+  "paginas": "311-318",
+  "articulo": "",
+  "url": "https://doi.org/10.1016/j.compag.2018.01.009"
+ },
+ "barbedo2018": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.biosystemseng.2018.05.013",
+  "titulo": "Factors influencing the use of deep learning for plant disease recognition",
+  "autores": [
+   {
+    "family": "Barbedo",
+    "given": "Jayme G.A."
+   }
+  ],
+  "contenedor": "Biosystems Engineering",
+  "editorial": "Elsevier BV",
+  "anio": 2018,
+  "volumen": "172",
+  "numero": "",
+  "paginas": "84-91",
+  "articulo": "",
+  "url": "https://doi.org/10.1016/j.biosystemseng.2018.05.013"
+ },
+ "esgario2020": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.compag.2019.105162",
+  "titulo": "Deep learning for classification and severity estimation of coffee leaf biotic stress",
+  "autores": [
+   {
+    "family": "Esgario",
+    "given": "José G.M."
+   },
+   {
+    "family": "Krohling",
+    "given": "Renato A."
+   },
+   {
+    "family": "Ventura",
+    "given": "José A."
+   }
+  ],
+  "contenedor": "Computers and Electronics in Agriculture",
+  "editorial": "Elsevier BV",
+  "anio": 2020,
+  "volumen": "169",
+  "numero": "",
+  "paginas": "105162",
+  "articulo": "105162",
+  "url": "https://doi.org/10.1016/j.compag.2019.105162"
+ },
+ "chavarro2023": {
+  "tipo": "articulo",
+  "doi": "10.3390/app13074565",
+  "titulo": "Influence of Hyperparameters in Deep Learning Models for Coffee Rust Detection",
+  "autores": [
+   {
+    "family": "Chavarro",
+    "given": "Adrian F."
+   },
+   {
+    "family": "Renza",
+    "given": "Diego"
+   },
+   {
+    "family": "Ballesteros",
+    "given": "Dora M."
+   }
+  ],
+  "contenedor": "Applied Sciences",
+  "editorial": "MDPI AG",
+  "anio": 2023,
+  "volumen": "13",
+  "numero": "7",
+  "paginas": "4565",
+  "articulo": "",
+  "url": "https://doi.org/10.3390/app13074565"
+ },
+ "adelaja2025": {
+  "tipo": "articulo",
+  "doi": "10.3390/agriengineering7010013",
+  "titulo": "Leveraging Deep Learning for Real-Time Coffee Leaf Disease Identification",
+  "autores": [
+   {
+    "family": "Adelaja",
+    "given": "Opeyemi"
+   },
+   {
+    "family": "Pranggono",
+    "given": "Bernardi"
+   }
+  ],
+  "contenedor": "AgriEngineering",
+  "editorial": "MDPI AG",
+  "anio": 2025,
+  "volumen": "7",
+  "numero": "1",
+  "paginas": "13",
+  "articulo": "",
+  "url": "https://doi.org/10.3390/agriengineering7010013"
+ },
+ "bidarakundi2025": {
+  "tipo": "articulo",
+  "doi": "10.1109/jsen.2024.3498050",
+  "titulo": "Coffee-Net: Deep Mobile Patch Generation Network for Coffee Leaf Disease Classification",
+  "autores": [
+   {
+    "family": "Bidarakundi",
+    "given": "Praveen M"
+   },
+   {
+    "family": "Muthu Kumar",
+    "given": "B."
+   }
+  ],
+  "contenedor": "IEEE Sensors Journal",
+  "editorial": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "anio": 2025,
+  "volumen": "25",
+  "numero": "4",
+  "paginas": "7355-7362",
+  "articulo": "",
+  "url": "https://doi.org/10.1109/jsen.2024.3498050"
+ },
+ "ahmad2023": {
+  "tipo": "articulo",
+  "doi": "10.1109/access.2023.3240100",
+  "titulo": "Toward Generalization of Deep Learning-Based Plant Disease Identification Under Controlled and Field Conditions",
+  "autores": [
+   {
+    "family": "Ahmad",
+    "given": "Aanis"
+   },
+   {
+    "family": "Gamal",
+    "given": "Aly El"
+   },
+   {
+    "family": "Saraswat",
+    "given": "Dharmendra"
+   }
+  ],
+  "contenedor": "IEEE Access",
+  "editorial": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "anio": 2023,
+  "volumen": "11",
+  "numero": "",
+  "paginas": "9042-9057",
+  "articulo": "",
+  "url": "https://doi.org/10.1109/access.2023.3240100"
+ },
+ "wu2023": {
+  "tipo": "articulo",
+  "doi": "10.34133/plantphenomics.0038",
+  "titulo": "From Laboratory to Field: Unsupervised Domain Adaptation for Plant Disease Recognition in the Wild",
+  "autores": [
+   {
+    "family": "Wu",
+    "given": "Xinlu"
+   },
+   {
+    "family": "Fan",
+    "given": "Xijian"
+   },
+   {
+    "family": "Luo",
+    "given": "Peng"
+   },
+   {
+    "family": "Choudhury",
+    "given": "Sruti Das"
+   },
+   {
+    "family": "Tjahjadi",
+    "given": "Tardi"
+   },
+   {
+    "family": "Hu",
+    "given": "Chunhua"
+   }
+  ],
+  "contenedor": "Plant Phenomics",
+  "editorial": "Elsevier BV",
+  "anio": 2023,
+  "volumen": "5",
+  "numero": "",
+  "paginas": "0038",
+  "articulo": "0038",
+  "url": "https://doi.org/10.34133/plantphenomics.0038"
+ },
+ "geirhos2020": {
+  "tipo": "articulo",
+  "doi": "10.1038/s42256-020-00257-z",
+  "titulo": "Shortcut learning in deep neural networks",
+  "autores": [
+   {
+    "family": "Geirhos",
+    "given": "Robert"
+   },
+   {
+    "family": "Jacobsen",
+    "given": "Jörn-Henrik"
+   },
+   {
+    "family": "Michaelis",
+    "given": "Claudio"
+   },
+   {
+    "family": "Zemel",
+    "given": "Richard"
+   },
+   {
+    "family": "Brendel",
+    "given": "Wieland"
+   },
+   {
+    "family": "Bethge",
+    "given": "Matthias"
+   },
+   {
+    "family": "Wichmann",
+    "given": "Felix A."
+   }
+  ],
+  "contenedor": "Nature Machine Intelligence",
+  "editorial": "Springer Science and Business Media LLC",
+  "anio": 2020,
+  "volumen": "2",
+  "numero": "11",
+  "paginas": "665-673",
+  "articulo": "",
+  "url": "https://doi.org/10.1038/s42256-020-00257-z"
+ },
+ "kapoor2023": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.patter.2023.100804",
+  "titulo": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "autores": [
+   {
+    "family": "Kapoor",
+    "given": "Sayash"
+   },
+   {
+    "family": "Narayanan",
+    "given": "Arvind"
+   }
+  ],
+  "contenedor": "Patterns",
+  "editorial": "Elsevier BV",
+  "anio": 2023,
+  "volumen": "4",
+  "numero": "9",
+  "paginas": "100804",
+  "articulo": "100804",
+  "url": "https://doi.org/10.1016/j.patter.2023.100804"
+ },
+ "parragaalava2019": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.dib.2019.104414",
+  "titulo": "RoCoLe: A robusta coffee leaf images dataset for evaluation of machine learning based methods in plant diseases recognition",
+  "autores": [
+   {
+    "family": "Parraga-Alava",
+    "given": "Jorge"
+   },
+   {
+    "family": "Cusme",
+    "given": "Kevin"
+   },
+   {
+    "family": "Loor",
+    "given": "Angélica"
+   },
+   {
+    "family": "Santander",
+    "given": "Esneider"
+   }
+  ],
+  "contenedor": "Data in Brief",
+  "editorial": "Elsevier BV",
+  "anio": 2019,
+  "volumen": "25",
+  "numero": "",
+  "paginas": "104414",
+  "articulo": "104414",
+  "url": "https://doi.org/10.1016/j.dib.2019.104414"
+ },
+ "rocole2019data": {
+  "tipo": "dataset",
+  "doi": "10.17632/c5yvn32dzg.2",
+  "titulo": "RoCoLe: A robusta coffee leaf images dataset",
+  "autores": [
+   {
+    "family": "Parraga-Alava",
+    "given": "Jorge"
+   },
+   {
+    "family": "Cusme",
+    "given": "Kevin"
+   },
+   {
+    "family": "Loor",
+    "given": "Angélica"
+   },
+   {
+    "family": "Santander",
+    "given": "Esneider"
+   }
+  ],
+  "contenedor": "Mendeley Data",
+  "editorial": "Mendeley Data",
+  "anio": 2019,
+  "version": "",
+  "url": "https://doi.org/10.17632/c5yvn32dzg.2"
+ },
+ "decafia2026": {
+  "tipo": "dataset",
+  "doi": "10.5281/zenodo.19931904",
+  "titulo": "DECAFIA: A Field-Collected Coffee Leaf Disease Detection Dataset from Santander, Colombia (CoffeeLeaf-CO)",
+  "autores": [
+   {
+    "family": "Rosas Ruiz",
+    "given": "Luis Esteban"
+   },
+   {
+    "family": "Salom Medina",
+    "given": "Andrey Fernando"
+   },
+   {
+    "family": "Barrero Perez",
+    "given": "Jaime Guillermo"
+   }
+  ],
+  "contenedor": "Zenodo",
+  "editorial": "Zenodo",
+  "anio": 2026,
+  "version": "",
+  "url": "https://doi.org/10.5281/zenodo.19931904"
+ },
+ "silva2020data": {
+  "tipo": "dataset",
+  "doi": "10.17632/vfxf4trtcg.5",
+  "titulo": "rust (Hemileia vastatrix) and leaf miner (Leucoptera coffeella) in coffee crop (Coffea arabica).",
+  "autores": [
+   {
+    "family": "Cavalcante Carneiro",
+    "given": "Álvaro Leandro"
+   }
+  ],
+  "contenedor": "Mendeley",
+  "editorial": "Mendeley",
+  "anio": 2020,
+  "version": "",
+  "url": "https://doi.org/10.17632/vfxf4trtcg.5"
+ },
+ "bracol2019data": {
+  "tipo": "dataset",
+  "doi": "10.17632/yy2k5y8mxg.1",
+  "titulo": "BRACOL - A Brazilian Arabica Coffee Leaf images dataset to identification and quantification of coffee diseases and pests",
+  "autores": [
+   {
+    "family": "Krohling",
+    "given": "Renato A."
+   }
+  ],
+  "contenedor": "Mendeley",
+  "editorial": "Mendeley",
+  "anio": 2019,
+  "version": "",
+  "url": "https://doi.org/10.17632/yy2k5y8mxg.1"
+ },
+ "jepkoech2021": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.dib.2021.107142",
+  "titulo": "Arabica coffee leaf images dataset for coffee leaf disease detection and classification",
+  "autores": [
+   {
+    "family": "Jepkoech",
+    "given": "Jennifer"
+   },
+   {
+    "family": "Mugo",
+    "given": "David Muchangi"
+   },
+   {
+    "family": "Kenduiywo",
+    "given": "Benson K."
+   },
+   {
+    "family": "Too",
+    "given": "Edna Chebet"
+   }
+  ],
+  "contenedor": "Data in Brief",
+  "editorial": "Elsevier BV",
+  "anio": 2021,
+  "volumen": "36",
+  "numero": "",
+  "paginas": "107142",
+  "articulo": "107142",
+  "url": "https://doi.org/10.1016/j.dib.2021.107142"
+ },
+ "jmuben2021data": {
+  "tipo": "dataset",
+  "doi": "10.17632/t2r6rszp5c",
+  "titulo": "JMuBEN",
+  "autores": [
+   {
+    "family": "Jepkoech",
+    "given": "Jennifer"
+   }
+  ],
+  "contenedor": "Mendeley",
+  "editorial": "Mendeley",
+  "anio": 2021,
+  "version": "",
+  "url": "https://doi.org/10.17632/t2r6rszp5c"
+ },
+ "jmuben2_2021data": {
+  "tipo": "dataset",
+  "doi": "10.17632/tgv3zb82nd",
+  "titulo": "JMuBEN2",
+  "autores": [
+   {
+    "family": "Jepkoech",
+    "given": "Jennifer"
+   }
+  ],
+  "contenedor": "Mendeley",
+  "editorial": "Mendeley",
+  "anio": 2021,
+  "version": "",
+  "url": "https://doi.org/10.17632/tgv3zb82nd"
+ },
+ "arocatrujillo2025": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.dib.2025.111421",
+  "titulo": "Colombian coffee tree leaves multispectral images dataset",
+  "autores": [
+   {
+    "family": "Aroca-Trujillo",
+    "given": "Jorge Luis"
+   },
+   {
+    "family": "Perez-Ruiz",
+    "given": "Alexander"
+   }
+  ],
+  "contenedor": "Data in Brief",
+  "editorial": "Elsevier BV",
+  "anio": 2025,
+  "volumen": "59",
+  "numero": "",
+  "paginas": "111421",
+  "articulo": "111421",
+  "url": "https://doi.org/10.1016/j.dib.2025.111421"
+ },
+ "deng2009": {
+  "tipo": "congreso",
+  "doi": "10.1109/CVPR.2009.5206848",
+  "titulo": "ImageNet: A large-scale hierarchical image database",
+  "autores": [
+   {
+    "family": "Deng",
+    "given": "Jia"
+   },
+   {
+    "family": "Dong",
+    "given": "Wei"
+   },
+   {
+    "family": "Socher",
+    "given": "Richard"
+   },
+   {
+    "family": "Li",
+    "given": "Li-Jia"
+   },
+   {
+    "family": "Li",
+    "given": "Kai"
+   },
+   {
+    "family": "Fei-Fei",
+    "given": "Li"
+   }
+  ],
+  "contenedor": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+  "editorial": "IEEE",
+  "anio": 2009,
+  "volumen": "",
+  "numero": "",
+  "paginas": "248-255",
+  "articulo": "",
+  "url": "https://doi.org/10.1109/CVPR.2009.5206848"
+ },
+ "tan2019": {
+  "tipo": "preprint",
+  "doi": "10.48550/arXiv.1905.11946",
+  "titulo": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+  "autores": [
+   {
+    "family": "Tan",
+    "given": "Mingxing"
+   },
+   {
+    "family": "Le",
+    "given": "Quoc V."
+   }
+  ],
+  "contenedor": "arXiv",
+  "editorial": "arXiv",
+  "anio": 2019,
+  "version": "5",
+  "url": "https://doi.org/10.48550/arXiv.1905.11946"
+ },
+ "sandler2018": {
+  "tipo": "congreso",
+  "doi": "10.1109/CVPR.2018.00474",
+  "titulo": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+  "autores": [
+   {
+    "family": "Sandler",
+    "given": "Mark"
+   },
+   {
+    "family": "Howard",
+    "given": "Andrew"
+   },
+   {
+    "family": "Zhu",
+    "given": "Menglong"
+   },
+   {
+    "family": "Zhmoginov",
+    "given": "Andrey"
+   },
+   {
+    "family": "Chen",
+    "given": "Liang-Chieh"
+   }
+  ],
+  "contenedor": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+  "editorial": "IEEE",
+  "anio": 2018,
+  "volumen": "",
+  "numero": "",
+  "paginas": "4510-4520",
+  "articulo": "",
+  "url": "https://doi.org/10.1109/CVPR.2018.00474"
+ },
+ "szegedy2016": {
+  "tipo": "congreso",
+  "doi": "10.1109/CVPR.2016.308",
+  "titulo": "Rethinking the Inception Architecture for Computer Vision",
+  "autores": [
+   {
+    "family": "Szegedy",
+    "given": "Christian"
+   },
+   {
+    "family": "Vanhoucke",
+    "given": "Vincent"
+   },
+   {
+    "family": "Ioffe",
+    "given": "Sergey"
+   },
+   {
+    "family": "Shlens",
+    "given": "Jon"
+   },
+   {
+    "family": "Wojna",
+    "given": "Zbigniew"
+   }
+  ],
+  "contenedor": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "editorial": "IEEE",
+  "anio": 2016,
+  "volumen": "",
+  "numero": "",
+  "paginas": "2818-2826",
+  "articulo": "",
+  "url": "https://doi.org/10.1109/CVPR.2016.308"
+ },
+ "kingma2014": {
+  "tipo": "preprint",
+  "doi": "10.48550/arXiv.1412.6980",
+  "titulo": "Adam: A Method for Stochastic Optimization",
+  "autores": [
+   {
+    "family": "Kingma",
+    "given": "Diederik P."
+   },
+   {
+    "family": "Ba",
+    "given": "Jimmy"
+   }
+  ],
+  "contenedor": "arXiv",
+  "editorial": "arXiv",
+  "anio": 2014,
+  "version": "9",
+  "url": "https://doi.org/10.48550/arXiv.1412.6980"
+ },
+ "guo2017": {
+  "tipo": "preprint",
+  "doi": "10.48550/arXiv.1706.04599",
+  "titulo": "On Calibration of Modern Neural Networks",
+  "autores": [
+   {
+    "family": "Guo",
+    "given": "Chuan"
+   },
+   {
+    "family": "Pleiss",
+    "given": "Geoff"
+   },
+   {
+    "family": "Sun",
+    "given": "Yu"
+   },
+   {
+    "family": "Weinberger",
+    "given": "Kilian Q."
+   }
+  ],
+  "contenedor": "arXiv",
+  "editorial": "arXiv",
+  "anio": 2017,
+  "version": "2",
+  "url": "https://doi.org/10.48550/arXiv.1706.04599"
+ },
+ "abadi2016": {
+  "tipo": "preprint",
+  "doi": "10.48550/arXiv.1603.04467",
+  "titulo": "TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems",
+  "autores": [
+   {
+    "family": "Abadi",
+    "given": "Martín"
+   },
+   {
+    "family": "Agarwal",
+    "given": "Ashish"
+   },
+   {
+    "family": "Barham",
+    "given": "Paul"
+   },
+   {
+    "family": "Brevdo",
+    "given": "Eugene"
+   },
+   {
+    "family": "Chen",
+    "given": "Zhifeng"
+   },
+   {
+    "family": "Citro",
+    "given": "Craig"
+   },
+   {
+    "family": "Corrado",
+    "given": "Greg S."
+   },
+   {
+    "family": "Davis",
+    "given": "Andy"
+   },
+   {
+    "family": "Dean",
+    "given": "Jeffrey"
+   },
+   {
+    "family": "Devin",
+    "given": "Matthieu"
+   },
+   {
+    "family": "Ghemawat",
+    "given": "Sanjay"
+   },
+   {
+    "family": "Goodfellow",
+    "given": "Ian"
+   },
+   {
+    "family": "Harp",
+    "given": "Andrew"
+   },
+   {
+    "family": "Irving",
+    "given": "Geoffrey"
+   },
+   {
+    "family": "Isard",
+    "given": "Michael"
+   },
+   {
+    "family": "Jia",
+    "given": "Yangqing"
+   },
+   {
+    "family": "Jozefowicz",
+    "given": "Rafal"
+   },
+   {
+    "family": "Kaiser",
+    "given": "Lukasz"
+   },
+   {
+    "family": "Kudlur",
+    "given": "Manjunath"
+   },
+   {
+    "family": "Levenberg",
+    "given": "Josh"
+   },
+   {
+    "family": "Mane",
+    "given": "Dan"
+   },
+   {
+    "family": "Monga",
+    "given": "Rajat"
+   },
+   {
+    "family": "Moore",
+    "given": "Sherry"
+   },
+   {
+    "family": "Murray",
+    "given": "Derek"
+   },
+   {
+    "family": "Olah",
+    "given": "Chris"
+   },
+   {
+    "family": "Schuster",
+    "given": "Mike"
+   },
+   {
+    "family": "Shlens",
+    "given": "Jonathon"
+   },
+   {
+    "family": "Steiner",
+    "given": "Benoit"
+   },
+   {
+    "family": "Sutskever",
+    "given": "Ilya"
+   },
+   {
+    "family": "Talwar",
+    "given": "Kunal"
+   },
+   {
+    "family": "Tucker",
+    "given": "Paul"
+   },
+   {
+    "family": "Vanhoucke",
+    "given": "Vincent"
+   },
+   {
+    "family": "Vasudevan",
+    "given": "Vijay"
+   },
+   {
+    "family": "Viegas",
+    "given": "Fernanda"
+   },
+   {
+    "family": "Vinyals",
+    "given": "Oriol"
+   },
+   {
+    "family": "Warden",
+    "given": "Pete"
+   },
+   {
+    "family": "Wattenberg",
+    "given": "Martin"
+   },
+   {
+    "family": "Wicke",
+    "given": "Martin"
+   },
+   {
+    "family": "Yu",
+    "given": "Yuan"
+   },
+   {
+    "family": "Zheng",
+    "given": "Xiaoqiang"
+   }
+  ],
+  "contenedor": "arXiv",
+  "editorial": "arXiv",
+  "anio": 2016,
+  "version": "2",
+  "url": "https://doi.org/10.48550/arXiv.1603.04467"
+ },
+ "nickolls2008": {
+  "tipo": "articulo",
+  "doi": "10.1145/1365490.1365500",
+  "titulo": "Scalable Parallel Programming with CUDA",
+  "autores": [
+   {
+    "family": "Nickolls",
+    "given": "John"
+   },
+   {
+    "family": "Buck",
+    "given": "Ian"
+   },
+   {
+    "family": "Garland",
+    "given": "Michael"
+   },
+   {
+    "family": "Skadron",
+    "given": "Kevin"
+   }
+  ],
+  "contenedor": "Queue",
+  "editorial": "Association for Computing Machinery (ACM)",
+  "anio": 2008,
+  "volumen": "6",
+  "numero": "2",
+  "paginas": "40-53",
+  "articulo": "",
+  "url": "https://doi.org/10.1145/1365490.1365500"
+ },
+ "bennun2019": {
+  "tipo": "articulo",
+  "doi": "10.1145/3320060",
+  "titulo": "Demystifying Parallel and Distributed Deep Learning",
+  "autores": [
+   {
+    "family": "Ben-Nun",
+    "given": "Tal"
+   },
+   {
+    "family": "Hoefler",
+    "given": "Torsten"
+   }
+  ],
+  "contenedor": "ACM Computing Surveys",
+  "editorial": "Association for Computing Machinery (ACM)",
+  "anio": 2019,
+  "volumen": "52",
+  "numero": "4",
+  "paginas": "1-43",
+  "articulo": "",
+  "url": "https://doi.org/10.1145/3320060"
+ },
+ "romerosandi2024": {
+  "tipo": "articulo",
+  "doi": "10.29375/25392115.5054",
+  "titulo": "A snapshot of parallelism in distributed deep learning training",
+  "autores": [
+   {
+    "family": "Romero-Sandí",
+    "given": "Hairol"
+   },
+   {
+    "family": "Núñez",
+    "given": "Gabriel"
+   },
+   {
+    "family": "Rojas",
+    "given": "Elvis"
+   }
+  ],
+  "contenedor": "Revista Colombiana de Computación",
+  "editorial": "Universidad Autonoma de Bucaramanga",
+  "anio": 2024,
+  "volumen": "25",
+  "numero": "1",
+  "paginas": "60-73",
+  "articulo": "",
+  "url": "https://doi.org/10.29375/25392115.5054"
+ },
+ "jacob2018": {
+  "tipo": "congreso",
+  "doi": "10.1109/CVPR.2018.00286",
+  "titulo": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+  "autores": [
+   {
+    "family": "Jacob",
+    "given": "Benoit"
+   },
+   {
+    "family": "Kligys",
+    "given": "Skirmantas"
+   },
+   {
+    "family": "Chen",
+    "given": "Bo"
+   },
+   {
+    "family": "Zhu",
+    "given": "Menglong"
+   },
+   {
+    "family": "Tang",
+    "given": "Matthew"
+   },
+   {
+    "family": "Howard",
+    "given": "Andrew"
+   },
+   {
+    "family": "Adam",
+    "given": "Hartwig"
+   },
+   {
+    "family": "Kalenichenko",
+    "given": "Dmitry"
+   }
+  ],
+  "contenedor": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+  "editorial": "IEEE",
+  "anio": 2018,
+  "volumen": "",
+  "numero": "",
+  "paginas": "2704-2713",
+  "articulo": "",
+  "url": "https://doi.org/10.1109/CVPR.2018.00286"
+ },
+ "khan2023": {
+  "tipo": "articulo",
+  "doi": "10.3389/fpls.2023.1308528",
+  "titulo": "Plant disease detection model for edge computing devices",
+  "autores": [
+   {
+    "family": "Khan",
+    "given": "Ameer Tamoor"
+   },
+   {
+    "family": "Jensen",
+    "given": "Signe Marie"
+   },
+   {
+    "family": "Khan",
+    "given": "Abdul Rehman"
+   },
+   {
+    "family": "Li",
+    "given": "Shuai"
+   }
+  ],
+  "contenedor": "Frontiers in Plant Science",
+  "editorial": "Frontiers Media SA",
+  "anio": 2023,
+  "volumen": "14",
+  "numero": "",
+  "paginas": "",
+  "articulo": "1308528",
+  "url": "https://doi.org/10.3389/fpls.2023.1308528"
+ },
+ "bordinyamashita2023": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.atech.2023.100183",
+  "titulo": "Coffee disease classification at the edge using deep learning",
+  "autores": [
+   {
+    "family": "Bordin Yamashita",
+    "given": "João Vitor Yukio"
+   },
+   {
+    "family": "Leite",
+    "given": "João Paulo R.R."
+   }
+  ],
+  "contenedor": "Smart Agricultural Technology",
+  "editorial": "Elsevier BV",
+  "anio": 2023,
+  "volumen": "4",
+  "numero": "",
+  "paginas": "100183",
+  "articulo": "100183",
+  "url": "https://doi.org/10.1016/j.atech.2023.100183"
+ },
+ "duhan2025": {
+  "tipo": "articulo",
+  "doi": "10.1016/j.cpb.2025.100459",
+  "titulo": "RTR_Lite_MobileNetV2: A lightweight and efficient model for plant disease detection and classification",
+  "autores": [
+   {
+    "family": "Duhan",
+    "given": "Sangeeta"
+   },
+   {
+    "family": "Gulia",
+    "given": "Preeti"
+   },
+   {
+    "family": "Gill",
+    "given": "Nasib Singh"
+   },
+   {
+    "family": "Narwal",
+    "given": "Ekta"
+   }
+  ],
+  "contenedor": "Current Plant Biology",
+  "editorial": "Elsevier BV",
+  "anio": 2025,
+  "volumen": "42",
+  "numero": "",
+  "paginas": "100459",
+  "articulo": "100459",
+  "url": "https://doi.org/10.1016/j.cpb.2025.100459"
+ },
+ "litert": {
+  "tipo": "web",
+  "autores": [
+   {
+    "family": "Google AI Edge",
+    "given": ""
+   }
+  ],
+  "titulo": "LiteRT overview",
+  "contenedor": "Google AI Edge documentation",
+  "anio": 2026,
+  "url": "https://ai.google.dev/edge/litert",
+  "accedido": "Nov. 20, 2026"
+ },
+ "camerax": {
+  "tipo": "web",
+  "autores": [
+   {
+    "family": "Android Developers",
+    "given": ""
+   }
+  ],
+  "titulo": "CameraX overview",
+  "contenedor": "Android Developers documentation",
+  "anio": 2026,
+  "url": "https://developer.android.com/media/camera/camerax",
+  "accedido": "Nov. 20, 2026"
+ }
+}
