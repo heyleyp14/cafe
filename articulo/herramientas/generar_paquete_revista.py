@@ -711,6 +711,19 @@ def fix_author_name(path):
             zout.writestr(item, data)
     tmp.replace(path)
 
+# The journal template carries sample dates ("Recibido: noviembre 21 de 2018 – Aceptado: enero 15 de 2020"). The
+# journal assigns these dates, so the article leaves them blank instead of showing sample values (user, 2026-12-03).
+RECEIVED_LINE = "Recibido: — Aceptado: —"
+
+def blank_received_dates(path):
+    d = Document(path)
+    paras = [p for p in d.paragraphs if p.text.strip().startswith("Recibido:")]
+    assert len(paras) == 1, (path, len(paras))
+    runs = paras[0].runs
+    runs[0].text = RECEIVED_LINE
+    for r in runs[1:]: r.text = ""
+    d.save(path)
+
 # ---------------------------------------------------------------- header clearance
 # In the journal's letter, declaration, project sheet and checklist the red header band is about 5.1 cm tall but the
 # top margin is 2.5 cm: page 1 clears the band with empty paragraphs, and from page 2 on the text runs under the
@@ -751,6 +764,7 @@ def main():
         build_checklist(c, out_dir, num, stats)
         for f in out_dir.glob("[2356]_*.docx"): clear_header(f)
         for f in out_dir.glob("*.docx"): fix_author_name(f)
+        blank_received_dates(art)
         print(c["carpeta"], "| article:", art.name, "| refs:", len(num), "| abstract words:", stats["res_es"], stats["res_en"],
               "| AI ref:", num["claude2026"])
 
