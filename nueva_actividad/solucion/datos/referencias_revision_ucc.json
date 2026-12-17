@@ -1,0 +1,2440 @@
+{
+ "rodriguezgallo2024coffee": {
+  "authors": [
+   {
+    "given": "Yakdiel",
+    "family": "Rodriguez-Gallo"
+   },
+   {
+    "given": "Hector",
+    "family": "Cañas"
+   },
+   {
+    "given": "Jordi",
+    "family": "Cruz"
+   },
+   {
+    "given": "Manuel",
+    "family": "Cardona"
+   },
+   {
+    "given": "Guillermo",
+    "family": "Medina-González"
+   }
+  ],
+  "title": "Coffee leaf rust and berry borer management in agroforestry systems: A systematic literature review",
+  "journal": "Smart Agricultural Technology",
+  "year": 2024,
+  "volume": "9",
+  "issue": "",
+  "pages": "100656",
+  "article": "100656",
+  "doi": "10.1016/j.atech.2024.100656",
+  "source": "crossref",
+  "constructo": "C1",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "aristizabal2022monitoring": {
+  "authors": [
+   {
+    "given": "Luis F.",
+    "family": "Aristizábal"
+   },
+   {
+    "given": "Melissa A.",
+    "family": "Johnson"
+   }
+  ],
+  "title": "Monitoring Coffee Leaf Rust (Hemileia vastatrix) on Commercial Coffee Farms in Hawaii: Early Insights from the First Year of Disease Incursion",
+  "journal": "Agronomy",
+  "year": 2022,
+  "volume": "12",
+  "issue": "5",
+  "pages": "1134",
+  "article": "",
+  "doi": "10.3390/agronomy12051134",
+  "source": "crossref",
+  "constructo": "C1",
+  "also_scopus": false,
+  "abstract_source": "Crossref"
+ },
+ "aristizabal2025fungicide": {
+  "authors": [
+   {
+    "given": "Luis F.",
+    "family": "Aristizábal"
+   },
+   {
+    "given": "Colby T.",
+    "family": "Maeda"
+   },
+   {
+    "given": "Tracie",
+    "family": "Matsumoto"
+   },
+   {
+    "given": "Melissa A.",
+    "family": "Johnson"
+   }
+  ],
+  "title": "Fungicide efficacy and duration of protection against coffee leaf rust (Hemileia vastatrix) on commercial coffee farms in Hawaii",
+  "journal": "Crop Protection",
+  "year": 2025,
+  "volume": "196",
+  "issue": "",
+  "pages": "107269",
+  "article": "107269",
+  "doi": "10.1016/j.cropro.2025.107269",
+  "source": "crossref",
+  "constructo": "C1",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "berihun2022status": {
+  "authors": [
+   {
+    "given": "Goytom",
+    "family": "Berihun"
+   },
+   {
+    "given": "Kumlachew",
+    "family": "Alemu"
+   }
+  ],
+  "title": "Status of coffee leaf rust ( Hemileia vastatrix ) and its management in Ethiopia: a review",
+  "journal": "Archives of Phytopathology and Plant Protection",
+  "year": 2022,
+  "volume": "55",
+  "issue": "20",
+  "pages": "2283-2300",
+  "article": "",
+  "doi": "10.1080/03235408.2023.2168173",
+  "source": "crossref",
+  "constructo": "C1",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "leite2022effects": {
+  "authors": [
+   {
+    "given": "Suzany A",
+    "family": "Leite"
+   },
+   {
+    "given": "Raul Narciso C",
+    "family": "Guedes"
+   },
+   {
+    "given": "Daniela R",
+    "family": "da Costa"
+   },
+   {
+    "given": "Yelitza C",
+    "family": "Colmenarez"
+   },
+   {
+    "given": "Sylvana N",
+    "family": "Matsumoto"
+   },
+   {
+    "given": "Mateus P",
+    "family": "dos Santos"
+   },
+   {
+    "given": "Beatriz S",
+    "family": "Coelho"
+   },
+   {
+    "given": "Aldenise A",
+    "family": "Moreira"
+   },
+   {
+    "given": "Maria A",
+    "family": "Castellani"
+   }
+  ],
+  "title": "The effects of thiamethoxam on coffee seedling morphophysiology and Neotropical leaf miner ( Leucoptera coffeella ) infestations",
+  "journal": "Pest Management Science",
+  "year": 2022,
+  "volume": "78",
+  "issue": "6",
+  "pages": "2581-2587",
+  "article": "",
+  "doi": "10.1002/ps.6889",
+  "source": "crossref",
+  "constructo": "C1",
+  "also_scopus": false,
+  "abstract_source": "Crossref"
+ },
+ "soares2022early": {
+  "authors": [
+   {
+    "given": "Analis da Silva",
+    "family": "Soares"
+   },
+   {
+    "given": "Bruno Sérgio",
+    "family": "Vieira"
+   },
+   {
+    "given": "Thalita Almeida",
+    "family": "Bezerra"
+   },
+   {
+    "given": "George Deroco",
+    "family": "Martins"
+   },
+   {
+    "given": "Ana Carolina Silva",
+    "family": "Siquieroli"
+   }
+  ],
+  "title": "Early Detection of Coffee Leaf Rust Caused by Hemileia vastatrix Using Multispectral Images",
+  "journal": "Agronomy",
+  "year": 2022,
+  "volume": "12",
+  "issue": "12",
+  "pages": "2911",
+  "article": "",
+  "doi": "10.3390/agronomy12122911",
+  "source": "crossref",
+  "constructo": "C2",
+  "also_scopus": false,
+  "abstract_source": "Crossref"
+ },
+ "santos2022vegetation": {
+  "authors": [
+   {
+    "given": "Luana Mendes dos",
+    "family": "Santos"
+   },
+   {
+    "given": "Gabriel Araújo e Silva",
+    "family": "Ferraz"
+   },
+   {
+    "given": "Diego Bedin",
+    "family": "Marin"
+   },
+   {
+    "given": "Milene Alves de Figueiredo",
+    "family": "Carvalho"
+   },
+   {
+    "given": "Jessica Ellen Lima",
+    "family": "Dias"
+   },
+   {
+    "given": "Ademilson de Oliveira",
+    "family": "Alecrim"
+   },
+   {
+    "given": "Mirian de Lourdes Oliveira e",
+    "family": "Silva"
+   }
+  ],
+  "title": "Vegetation Indices Applied to Suborbital Multispectral Images of Healthy Coffee and Coffee Infested with Coffee Leaf Miner",
+  "journal": "AgriEngineering",
+  "year": 2022,
+  "volume": "4",
+  "issue": "1",
+  "pages": "311-319",
+  "article": "",
+  "doi": "10.3390/agriengineering4010021",
+  "source": "crossref",
+  "constructo": "C2",
+  "also_scopus": false,
+  "abstract_source": "Crossref"
+ },
+ "jackulin2022comprehensive": {
+  "authors": [
+   {
+    "given": "C",
+    "family": "Jackulin"
+   },
+   {
+    "given": "S.",
+    "family": "Murugavalli"
+   }
+  ],
+  "title": "A comprehensive review on detection of plant disease using machine learning and deep learning approaches",
+  "journal": "Measurement: Sensors",
+  "year": 2022,
+  "volume": "24",
+  "issue": "",
+  "pages": "100441",
+  "article": "100441",
+  "doi": "10.1016/j.measen.2022.100441",
+  "source": "crossref",
+  "constructo": "C2",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "sharma2026machine": {
+  "authors": [
+   {
+    "given": "Anchal",
+    "family": "Sharma"
+   },
+   {
+    "given": "Madan Mohan",
+    "family": "Sharma"
+   },
+   {
+    "given": "Himanshu",
+    "family": "Priyadarshi"
+   }
+  ],
+  "title": "Machine learning-integrated plant biosensors for precision agriculture: A systematic review of stress detection, pathogen monitoring and smart crop management",
+  "journal": "Sensors and Actuators Reports",
+  "year": 2026,
+  "volume": "12",
+  "issue": "",
+  "pages": "100502",
+  "article": "100502",
+  "doi": "10.1016/j.snr.2026.100502",
+  "source": "crossref",
+  "constructo": "C2",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "arocatrujillo2025colombian": {
+  "authors": [
+   {
+    "given": "Jorge Luis",
+    "family": "Aroca-Trujillo"
+   },
+   {
+    "given": "Alexander",
+    "family": "Perez-Ruiz"
+   }
+  ],
+  "title": "Colombian coffee tree leaves multispectral images dataset",
+  "journal": "Data in Brief",
+  "year": 2025,
+  "volume": "59",
+  "issue": "",
+  "pages": "111421",
+  "article": "111421",
+  "doi": "10.1016/j.dib.2025.111421",
+  "source": "crossref",
+  "constructo": "C3",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "tuestamonteza2023coleaf": {
+  "authors": [
+   {
+    "given": "Victor A.",
+    "family": "Tuesta-Monteza"
+   },
+   {
+    "given": "Heber I.",
+    "family": "Mejia-Cabrera"
+   },
+   {
+    "given": "Juan",
+    "family": "Arcila-Diaz"
+   }
+  ],
+  "title": "CoLeaf-DB: Peruvian coffee leaf images dataset for coffee leaf nutritional deficiencies detection and classification",
+  "journal": "Data in Brief",
+  "year": 2023,
+  "volume": "48",
+  "issue": "",
+  "pages": "109226",
+  "article": "109226",
+  "doi": "10.1016/j.dib.2023.109226",
+  "source": "crossref",
+  "constructo": "C3",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "bordinyamashita2023coffee": {
+  "authors": [
+   {
+    "given": "João Vitor Yukio",
+    "family": "Bordin Yamashita"
+   },
+   {
+    "given": "João Paulo R.R.",
+    "family": "Leite"
+   }
+  ],
+  "title": "Coffee disease classification at the edge using deep learning",
+  "journal": "Smart Agricultural Technology",
+  "year": 2023,
+  "volume": "4",
+  "issue": "",
+  "pages": "100183",
+  "article": "100183",
+  "doi": "10.1016/j.atech.2023.100183",
+  "source": "crossref",
+  "constructo": "C4",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "adelaja2025leveraging": {
+  "authors": [
+   {
+    "given": "Opeyemi",
+    "family": "Adelaja"
+   },
+   {
+    "given": "Bernardi",
+    "family": "Pranggono"
+   }
+  ],
+  "title": "Leveraging Deep Learning for Real-Time Coffee Leaf Disease Identification",
+  "journal": "AgriEngineering",
+  "year": 2025,
+  "volume": "7",
+  "issue": "1",
+  "pages": "13",
+  "article": "",
+  "doi": "10.3390/agriengineering7010013",
+  "source": "crossref",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Crossref"
+ },
+ "chavarro2023influence": {
+  "authors": [
+   {
+    "given": "Adrian F.",
+    "family": "Chavarro"
+   },
+   {
+    "given": "Diego",
+    "family": "Renza"
+   },
+   {
+    "given": "Dora M.",
+    "family": "Ballesteros"
+   }
+  ],
+  "title": "Influence of Hyperparameters in Deep Learning Models for Coffee Rust Detection",
+  "journal": "Applied Sciences",
+  "year": 2023,
+  "volume": "13",
+  "issue": "7",
+  "pages": "4565",
+  "article": "",
+  "doi": "10.3390/app13074565",
+  "source": "crossref",
+  "constructo": "C4",
+  "also_scopus": false,
+  "abstract_source": "Crossref"
+ },
+ "bidarakundi2025coffee": {
+  "authors": [
+   {
+    "given": "Praveen M",
+    "family": "Bidarakundi"
+   },
+   {
+    "given": "B.",
+    "family": "Muthu Kumar"
+   }
+  ],
+  "title": "Coffee-Net: Deep Mobile Patch Generation Network for Coffee Leaf Disease Classification",
+  "journal": "IEEE Sensors Journal",
+  "year": 2025,
+  "volume": "25",
+  "issue": "4",
+  "pages": "7355-7362",
+  "article": "",
+  "doi": "10.1109/jsen.2024.3498050",
+  "source": "crossref",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Semantic Scholar"
+ },
+ "paymode2022transfer": {
+  "authors": [
+   {
+    "given": "Ananda S.",
+    "family": "Paymode"
+   },
+   {
+    "given": "Vandana B.",
+    "family": "Malode"
+   }
+  ],
+  "title": "Transfer Learning for Multi-Crop Leaf Disease Image Classification using Convolutional Neural Network VGG",
+  "journal": "Artificial Intelligence in Agriculture",
+  "year": 2022,
+  "volume": "6",
+  "issue": "",
+  "pages": "23-33",
+  "article": "",
+  "doi": "10.1016/j.aiia.2021.12.002",
+  "source": "crossref",
+  "constructo": "C4",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "araaf2024coffee": {
+  "authors": [
+   {
+    "given": "Raka Thoriq",
+    "family": "Araaf"
+   },
+   {
+    "given": "Arkar",
+    "family": "Minn"
+   },
+   {
+    "given": "Tofael",
+    "family": "Ahamed"
+   }
+  ],
+  "title": "Coffee Leaf Rust Disease Detection and Implementation of an Edge Device for Pruning Infected Leaves via Deep Learning Algorithms",
+  "journal": "Sensors",
+  "year": 2024,
+  "volume": "24",
+  "issue": "24",
+  "pages": "8018",
+  "article": "",
+  "doi": "10.3390/s24248018",
+  "source": "crossref",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Crossref"
+ },
+ "ahmad2023toward": {
+  "authors": [
+   {
+    "given": "Aanis",
+    "family": "Ahmad"
+   },
+   {
+    "given": "Aly El",
+    "family": "Gamal"
+   },
+   {
+    "given": "Dharmendra",
+    "family": "Saraswat"
+   }
+  ],
+  "title": "Toward Generalization of Deep Learning-Based Plant Disease Identification Under Controlled and Field Conditions",
+  "journal": "IEEE Access",
+  "year": 2023,
+  "volume": "11",
+  "issue": "",
+  "pages": "9042-9057",
+  "article": "",
+  "doi": "10.1109/access.2023.3240100",
+  "source": "crossref",
+  "constructo": "C5",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "wu2023from": {
+  "authors": [
+   {
+    "given": "Xinlu",
+    "family": "Wu"
+   },
+   {
+    "given": "Xijian",
+    "family": "Fan"
+   },
+   {
+    "given": "Peng",
+    "family": "Luo"
+   },
+   {
+    "given": "Sruti Das",
+    "family": "Choudhury"
+   },
+   {
+    "given": "Tardi",
+    "family": "Tjahjadi"
+   },
+   {
+    "given": "Chunhua",
+    "family": "Hu"
+   }
+  ],
+  "title": "From Laboratory to Field: Unsupervised Domain Adaptation for Plant Disease Recognition in the Wild",
+  "journal": "Plant Phenomics",
+  "year": 2023,
+  "volume": "5",
+  "issue": "",
+  "pages": "0038",
+  "article": "0038",
+  "doi": "10.34133/plantphenomics.0038",
+  "source": "crossref",
+  "constructo": "C5",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "jeon2026bridging": {
+  "authors": [
+   {
+    "given": "Woosang",
+    "family": "Jeon"
+   },
+   {
+    "given": "Taehyeong",
+    "family": "Kim"
+   },
+   {
+    "given": "Sanghyeok",
+    "family": "Choi"
+   },
+   {
+    "given": "Kyuseok",
+    "family": "Yang"
+   },
+   {
+    "given": "Seong-Yeop",
+    "family": "Kim"
+   },
+   {
+    "given": "Mungyeong",
+    "family": "Song"
+   }
+  ],
+  "title": "Bridging the Lab-to-Field gap in plant disease diagnosis through unsupervised domain adaptation enhanced by background recomposition",
+  "journal": "Ecological Informatics",
+  "year": 2026,
+  "volume": "93",
+  "issue": "",
+  "pages": "103579",
+  "article": "103579",
+  "doi": "10.1016/j.ecoinf.2025.103579",
+  "source": "crossref",
+  "constructo": "C5",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "bouacida2025innovative": {
+  "authors": [
+   {
+    "given": "Imane",
+    "family": "Bouacida"
+   },
+   {
+    "given": "Brahim",
+    "family": "Farou"
+   },
+   {
+    "given": "Lynda",
+    "family": "Djakhdjakha"
+   },
+   {
+    "given": "Hamid",
+    "family": "Seridi"
+   },
+   {
+    "given": "Muhammet",
+    "family": "Kurulay"
+   }
+  ],
+  "title": "Innovative deep learning approach for cross-crop plant disease detection: A generalized method for identifying unhealthy leaves",
+  "journal": "Information Processing in Agriculture",
+  "year": 2025,
+  "volume": "12",
+  "issue": "1",
+  "pages": "54-67",
+  "article": "",
+  "doi": "10.1016/j.inpa.2024.03.002",
+  "source": "crossref",
+  "constructo": "C5",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "patil2023study": {
+  "authors": [
+   {
+    "given": "Mahesh S",
+    "family": "Patil"
+   },
+   {
+    "given": "Satyadhyan",
+    "family": "Chickerur"
+   }
+  ],
+  "title": "Study of Data and Model parallelism in Distributed Deep learning for Diabetic retinopathy classification",
+  "journal": "Procedia Computer Science",
+  "year": 2023,
+  "volume": "218",
+  "issue": "",
+  "pages": "2253-2263",
+  "article": "",
+  "doi": "10.1016/j.procs.2023.01.201",
+  "source": "crossref",
+  "constructo": "C6",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "romerosandi2024snapshot": {
+  "authors": [
+   {
+    "given": "Hairol",
+    "family": "Romero-Sandí"
+   },
+   {
+    "given": "Gabriel",
+    "family": "Núñez"
+   },
+   {
+    "given": "Elvis",
+    "family": "Rojas"
+   }
+  ],
+  "title": "A snapshot of parallelism in distributed deep learning training",
+  "journal": "Revista Colombiana de Computación",
+  "year": 2024,
+  "volume": "25",
+  "issue": "1",
+  "pages": "60-73",
+  "article": "",
+  "doi": "10.29375/25392115.5054",
+  "source": "crossref",
+  "constructo": "C6",
+  "also_scopus": false,
+  "abstract_source": "Crossref"
+ },
+ "castello2023analyzing": {
+  "authors": [
+   {
+    "given": "Adrián",
+    "family": "Castelló"
+   },
+   {
+    "given": "Mar",
+    "family": "Catalán"
+   },
+   {
+    "given": "Manuel F.",
+    "family": "Dolz"
+   },
+   {
+    "given": "Enrique S.",
+    "family": "Quintana-Ortí"
+   },
+   {
+    "given": "José",
+    "family": "Duato"
+   }
+  ],
+  "title": "Analyzing the impact of the MPI allreduce in distributed training of convolutional neural networks",
+  "journal": "Computing",
+  "year": 2023,
+  "volume": "105",
+  "issue": "5",
+  "pages": "1101-1119",
+  "article": "",
+  "doi": "10.1007/s00607-021-01029-2",
+  "source": "crossref",
+  "constructo": "C6",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "liang2023survey": {
+  "authors": [
+   {
+    "given": "Peng",
+    "family": "Liang"
+   },
+   {
+    "given": "Yu",
+    "family": "Tang"
+   },
+   {
+    "given": "Xiaoda",
+    "family": "Zhang"
+   },
+   {
+    "given": "Youhui",
+    "family": "Bai"
+   },
+   {
+    "given": "Teng",
+    "family": "Su"
+   },
+   {
+    "given": "Zhiquan",
+    "family": "Lai"
+   },
+   {
+    "given": "Linbo",
+    "family": "Qiao"
+   },
+   {
+    "given": "Dongsheng",
+    "family": "Li"
+   }
+  ],
+  "title": "A Survey on Auto-Parallelism of Large-Scale Deep Learning Training",
+  "journal": "IEEE Transactions on Parallel and Distributed Systems",
+  "year": 2023,
+  "volume": "34",
+  "issue": "8",
+  "pages": "2377-2390",
+  "article": "",
+  "doi": "10.1109/tpds.2023.3281931",
+  "source": "crossref",
+  "constructo": "C6",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "duhan2025lite": {
+  "authors": [
+   {
+    "given": "Sangeeta",
+    "family": "Duhan"
+   },
+   {
+    "given": "Preeti",
+    "family": "Gulia"
+   },
+   {
+    "given": "Nasib Singh",
+    "family": "Gill"
+   },
+   {
+    "given": "Ekta",
+    "family": "Narwal"
+   }
+  ],
+  "title": "RTR_Lite_MobileNetV2: A lightweight and efficient model for plant disease detection and classification",
+  "journal": "Current Plant Biology",
+  "year": 2025,
+  "volume": "42",
+  "issue": "",
+  "pages": "100459",
+  "article": "100459",
+  "doi": "10.1016/j.cpb.2025.100459",
+  "source": "crossref",
+  "constructo": "C7",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "nayak2023application": {
+  "authors": [
+   {
+    "given": "Anshuman",
+    "family": "Nayak"
+   },
+   {
+    "given": "Somsubhra",
+    "family": "Chakraborty"
+   },
+   {
+    "given": "Dillip Kumar",
+    "family": "Swain"
+   }
+  ],
+  "title": "Application of smartphone-image processing and transfer learning for rice disease and nutrient deficiency detection",
+  "journal": "Smart Agricultural Technology",
+  "year": 2023,
+  "volume": "4",
+  "issue": "",
+  "pages": "100195",
+  "article": "100195",
+  "doi": "10.1016/j.atech.2023.100195",
+  "source": "crossref",
+  "constructo": "C7",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "khan2023plant": {
+  "authors": [
+   {
+    "given": "Ameer Tamoor",
+    "family": "Khan"
+   },
+   {
+    "given": "Signe Marie",
+    "family": "Jensen"
+   },
+   {
+    "given": "Abdul Rehman",
+    "family": "Khan"
+   },
+   {
+    "given": "Shuai",
+    "family": "Li"
+   }
+  ],
+  "title": "Plant disease detection model for edge computing devices",
+  "journal": "Frontiers in Plant Science",
+  "year": 2023,
+  "volume": "14",
+  "issue": "",
+  "pages": "",
+  "article": "1308528",
+  "doi": "10.3389/fpls.2023.1308528",
+  "source": "crossref",
+  "constructo": "C7",
+  "also_scopus": false,
+  "abstract_source": "Crossref"
+ },
+ "ramanareddy2025deep": {
+  "authors": [
+   {
+    "given": "B.",
+    "family": "Ramana Reddy"
+   },
+   {
+    "given": "Gauri",
+    "family": "Kalnoor"
+   },
+   {
+    "given": "Mudigonda",
+    "family": "Devashish"
+   },
+   {
+    "given": "Palagiri",
+    "family": "Sai Karthik Reddy"
+   }
+  ],
+  "title": "Deep Learning Based Mobile Application for Automated Plant Disease Detection",
+  "journal": "IEEE Access",
+  "year": 2025,
+  "volume": "13",
+  "issue": "",
+  "pages": "107917-107925",
+  "article": "",
+  "doi": "10.1109/access.2025.3581099",
+  "source": "crossref",
+  "constructo": "C7",
+  "also_scopus": false,
+  "abstract_source": "Semantic Scholar"
+ },
+ "piccialli2025agrifold": {
+  "authors": [
+   {
+    "given": "Francesco",
+    "family": "Piccialli"
+   },
+   {
+    "given": "Ciro",
+    "family": "Della Bruna"
+   },
+   {
+    "given": "Diletta",
+    "family": "Chiaro"
+   },
+   {
+    "given": "Pian",
+    "family": "Qi"
+   },
+   {
+    "given": "Martina",
+    "family": "Savoia"
+   }
+  ],
+  "title": "AGRIFOLD: AGRIculture Federated learning for Optimized Leaf disease Detection",
+  "journal": "Expert Systems with Applications",
+  "year": 2025,
+  "volume": "289",
+  "issue": "",
+  "pages": "128371",
+  "article": "128371",
+  "doi": "10.1016/j.eswa.2025.128371",
+  "source": "crossref",
+  "constructo": "C8",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "ghazal2024computer": {
+  "authors": [
+   {
+    "given": "Sumaira",
+    "family": "Ghazal"
+   },
+   {
+    "given": "Arslan",
+    "family": "Munir"
+   },
+   {
+    "given": "Waqar S.",
+    "family": "Qureshi"
+   }
+  ],
+  "title": "Computer vision in smart agriculture and precision farming: Techniques and applications",
+  "journal": "Artificial Intelligence in Agriculture",
+  "year": 2024,
+  "volume": "13",
+  "issue": "",
+  "pages": "64-83",
+  "article": "",
+  "doi": "10.1016/j.aiia.2024.06.004",
+  "source": "crossref",
+  "constructo": "C8",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "kumi2022cocoa": {
+  "authors": [
+   {
+    "given": "Sandra",
+    "family": "Kumi"
+   },
+   {
+    "given": "Dylan",
+    "family": "Kelly"
+   },
+   {
+    "given": "Jonathan",
+    "family": "Woodstuff"
+   },
+   {
+    "given": "Richard K.",
+    "family": "Lomotey"
+   },
+   {
+    "given": "Rita",
+    "family": "Orji"
+   },
+   {
+    "given": "Ralph",
+    "family": "Deters"
+   }
+  ],
+  "title": "Cocoa Companion: Deep Learning-Based Smartphone Application for Cocoa Disease Detection",
+  "journal": "Procedia Computer Science",
+  "year": 2022,
+  "volume": "203",
+  "issue": "",
+  "pages": "87-94",
+  "article": "",
+  "doi": "10.1016/j.procs.2022.07.013",
+  "source": "crossref",
+  "constructo": "C8",
+  "also_scopus": false,
+  "abstract_source": "OpenAlex"
+ },
+ "wanyonyi2026comparative": {
+  "authors": [
+   {
+    "given": "M.",
+    "family": "Wanyonyi"
+   },
+   {
+    "given": "J.G.",
+    "family": "Akelo"
+   },
+   {
+    "given": "V.N.",
+    "family": "Njenga"
+   },
+   {
+    "given": "F.O.",
+    "family": "Keraro"
+   },
+   {
+    "given": "T.M.",
+    "family": "Kioko"
+   }
+  ],
+  "title": "Comparative and complementary use of Bayesian inference and supervised learning for predictive modeling of coffee rust incidence among Kenyan smallholder farmers",
+  "journal": "PLOS Climate",
+  "year": 2026,
+  "volume": "5",
+  "issue": "4",
+  "pages": "",
+  "article": "e0000754",
+  "doi": "10.1371/journal.pclm.0000754",
+  "source": "scopus",
+  "constructo": "C1",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "deoliveiraaparecido2026predictive": {
+  "authors": [
+   {
+    "given": "L.E.",
+    "family": "de Oliveira Aparecido"
+   },
+   {
+    "given": "G.B.",
+    "family": "Torsoni"
+   },
+   {
+    "given": "R.F.",
+    "family": "de Lima"
+   },
+   {
+    "given": "J.A.",
+    "family": "Lorençone"
+   },
+   {
+    "given": "P.A.",
+    "family": "Lorençone"
+   },
+   {
+    "given": "G.G.",
+    "family": "de Oliveira"
+   },
+   {
+    "given": "D.",
+    "family": "Saqui"
+   },
+   {
+    "given": "G.",
+    "family": "de Souza Rolim"
+   },
+   {
+    "given": "A.V.",
+    "family": "Marques"
+   }
+  ],
+  "title": "Predictive modeling of coffee leaf rust severity in Brazil under different yielding conditions",
+  "journal": "Theoretical and Applied Climatology",
+  "year": 2026,
+  "volume": "157",
+  "issue": "7",
+  "pages": "",
+  "article": "456",
+  "doi": "10.1007/s00704-026-06384-8",
+  "source": "scopus",
+  "constructo": "C1",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "geronimoisidro2025spatiotemporal": {
+  "authors": [
+   {
+    "given": "F.",
+    "family": "Geronimo-Isidro"
+   },
+   {
+    "given": "J.J.",
+    "family": "Figueroa-Jimenez"
+   },
+   {
+    "given": "N.A.",
+    "family": "Gabayno-Laguatan"
+   },
+   {
+    "given": "T.E.J.",
+    "family": "Lacuesta-Jalotjot"
+   },
+   {
+    "given": "J.T.",
+    "family": "Cabangbang-Jaranilla"
+   },
+   {
+    "given": "S.A.B.",
+    "family": "Macabago"
+   },
+   {
+    "given": "C.E.",
+    "family": "Ocenar-Bautista"
+   },
+   {
+    "given": "J.E.",
+    "family": "Limbo-Dizon"
+   },
+   {
+    "given": "D.E.",
+    "family": "Buebos-Esteve"
+   },
+   {
+    "given": "N.H.A.",
+    "family": "Dagamac"
+   }
+  ],
+  "title": "Spatiotemporal modeling of Hemileia vastatrix using multiple machine learning algorithms: implications for disease surveillance of the coffee leaf rust disease in the Philippines",
+  "journal": "Journal of Plant Pathology",
+  "year": 2025,
+  "volume": "107",
+  "issue": "4",
+  "pages": "2011-2026",
+  "article": "",
+  "doi": "10.1007/s42161-025-01958-3",
+  "source": "scopus",
+  "constructo": "C1",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "vilela2024detection": {
+  "authors": [
+   {
+    "given": "E.F.",
+    "family": "Vilela"
+   },
+   {
+    "given": "C.A.D.",
+    "family": "Silva"
+   },
+   {
+    "given": "J.M.C.",
+    "family": "Botti"
+   },
+   {
+    "given": "E.F.",
+    "family": "Martins"
+   },
+   {
+    "given": "C.C.",
+    "family": "Santana"
+   },
+   {
+    "given": "D.B.",
+    "family": "Marin"
+   },
+   {
+    "given": "A.R.D.J.",
+    "family": "Freitas"
+   },
+   {
+    "given": "C.",
+    "family": "Jaramillo-Giraldo"
+   },
+   {
+    "given": "I.P.D.C.",
+    "family": "Lopes"
+   },
+   {
+    "given": "L.D.P.",
+    "family": "Corrêdo"
+   },
+   {
+    "given": "D.M.D.",
+    "family": "Queiroz"
+   },
+   {
+    "given": "G.",
+    "family": "Rossi"
+   },
+   {
+    "given": "G.",
+    "family": "Bambi"
+   },
+   {
+    "given": "L.",
+    "family": "Conti"
+   },
+   {
+    "given": "M.",
+    "family": "Venzon"
+   }
+  ],
+  "title": "Detection of Coffee Leaf Miner Using RGB Aerial Imagery and Machine Learning",
+  "journal": "AgriEngineering",
+  "year": 2024,
+  "volume": "6",
+  "issue": "3",
+  "pages": "3174-3186",
+  "article": "",
+  "doi": "10.3390/agriengineering6030181",
+  "source": "scopus",
+  "constructo": "C2",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "vilela2024remote": {
+  "authors": [
+   {
+    "given": "E.F.",
+    "family": "Vilela"
+   },
+   {
+    "given": "G.D.M.D.",
+    "family": "Castro"
+   },
+   {
+    "given": "D.B.",
+    "family": "Marin"
+   },
+   {
+    "given": "C.C.",
+    "family": "Santana"
+   },
+   {
+    "given": "D.H.",
+    "family": "Leite"
+   },
+   {
+    "given": "C.D.S.M.",
+    "family": "Matos"
+   },
+   {
+    "given": "C.A.D.",
+    "family": "Silva"
+   },
+   {
+    "given": "I.P.D.C.",
+    "family": "Lopes"
+   },
+   {
+    "given": "D.M.D.",
+    "family": "Queiroz"
+   },
+   {
+    "given": "R.A.",
+    "family": "Silva"
+   },
+   {
+    "given": "G.",
+    "family": "Rossi"
+   },
+   {
+    "given": "G.",
+    "family": "Bambi"
+   },
+   {
+    "given": "L.",
+    "family": "Conti"
+   },
+   {
+    "given": "M.",
+    "family": "Venzon"
+   }
+  ],
+  "title": "Remote Monitoring of Coffee Leaf Miner Infestation Using Machine Learning",
+  "journal": "AgriEngineering",
+  "year": 2024,
+  "volume": "6",
+  "issue": "2",
+  "pages": "1697-1711",
+  "article": "",
+  "doi": "10.3390/agriengineering6020098",
+  "source": "scopus",
+  "constructo": "C2",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "lim2026machine": {
+  "authors": [
+   {
+    "given": "S.",
+    "family": "Lim"
+   },
+   {
+    "given": "E.",
+    "family": "Ahn"
+   },
+   {
+    "given": "D.",
+    "family": "Zhang"
+   },
+   {
+    "given": "L.W.",
+    "family": "Meinhardt"
+   },
+   {
+    "given": "S.",
+    "family": "Park"
+   }
+  ],
+  "title": "Machine-learning-based analysis of host-depleted k-mer profiles for early detection and abundance estimation of coffee pathogens",
+  "journal": "Bioinformatics Advances",
+  "year": 2026,
+  "volume": "6",
+  "issue": "1",
+  "pages": "",
+  "article": "vbag224",
+  "doi": "10.1093/bioadv/vbag224",
+  "source": "scopus",
+  "constructo": "C2",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "romerobenavides2026foundation": {
+  "authors": [
+   {
+    "given": "M.P.",
+    "family": "Romero-Benavides"
+   },
+   {
+    "given": "W.M.",
+    "family": "Moura"
+   },
+   {
+    "given": "E.M.",
+    "family": "Del Ponte"
+   }
+  ],
+  "title": "Foundation Model-Assisted Segmentation Enables Robust Field-Based Severity Estimation: A Case-Study of Coffee Leaf Rust",
+  "journal": "Plant Pathology",
+  "year": 2026,
+  "volume": "75",
+  "issue": "3",
+  "pages": "",
+  "article": "e70191",
+  "doi": "10.1111/ppa.70191",
+  "source": "scopus",
+  "constructo": "C2",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "zunigacajas2025estimating": {
+  "authors": [
+   {
+    "given": "J.J.",
+    "family": "Zuñiga Cajas"
+   },
+   {
+    "given": "O.D.",
+    "family": "Peña Ramos"
+   },
+   {
+    "given": "E.",
+    "family": "Lasso"
+   },
+   {
+    "given": "J.",
+    "family": "Avelino"
+   },
+   {
+    "given": "J.C.",
+    "family": "Corrales"
+   },
+   {
+    "given": "C.N.",
+    "family": "Figueroa Martínez"
+   }
+  ],
+  "title": "Estimating the severity of coffee leaf rust using deep learning and image processing",
+  "journal": "Inteligencia Artificial",
+  "year": 2025,
+  "volume": "28",
+  "issue": "76",
+  "pages": "200-222",
+  "article": "",
+  "doi": "10.4114/intartif.vol28iss76pp200-222",
+  "source": "scopus",
+  "constructo": "C2",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "pham2025ambiguity": {
+  "authors": [
+   {
+    "given": "T.-C.",
+    "family": "Pham"
+   },
+   {
+    "given": "T.-N.",
+    "family": "Nguyen"
+   },
+   {
+    "given": "V.-D.",
+    "family": "Nguyen"
+   }
+  ],
+  "title": "Ambiguity-aware semi-supervised learning for leaf disease classification",
+  "journal": "Scientific Reports",
+  "year": 2025,
+  "volume": "15",
+  "issue": "1",
+  "pages": "",
+  "article": "14070",
+  "doi": "10.1038/s41598-025-95849-3",
+  "source": "scopus",
+  "constructo": "C3",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "pham2025enhancing": {
+  "authors": [
+   {
+    "given": "T.-C.",
+    "family": "Pham"
+   },
+   {
+    "given": "T.-N.",
+    "family": "Nguyen"
+   },
+   {
+    "given": "V.-D.",
+    "family": "Hoang"
+   },
+   {
+    "given": "V.-D.",
+    "family": "Nguyen"
+   }
+  ],
+  "title": "Enhancing Coffee Leaf Disease Classification via Active Learning and Diverse Sample Selection",
+  "journal": "IEEE Access",
+  "year": 2025,
+  "volume": "13",
+  "issue": "",
+  "pages": "161410-161422",
+  "article": "",
+  "doi": "10.1109/access.2025.3609540",
+  "source": "scopus",
+  "constructo": "C3",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "venkatraman2026automated": {
+  "authors": [
+   {
+    "given": "S.",
+    "family": "Venkatraman"
+   },
+   {
+    "given": "M.",
+    "family": "Mani"
+   },
+   {
+    "given": "A.",
+    "family": "Balasundaram"
+   },
+   {
+    "given": "A.",
+    "family": "Shaik"
+   }
+  ],
+  "title": "Automated coffee leaf disease classification via deep feature extraction with PhytoV2Net and InceptionV3 architectures",
+  "journal": "Frontiers in Agronomy",
+  "year": 2026,
+  "volume": "8",
+  "issue": "",
+  "pages": "",
+  "article": "1767554",
+  "doi": "10.3389/fagro.2026.1767554",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "apriani2026from": {
+  "authors": [
+   {
+    "given": "A.",
+    "family": "Apriani"
+   },
+   {
+    "given": "R.",
+    "family": "Rismayat"
+   },
+   {
+    "given": "M.",
+    "family": "Zulfiki"
+   },
+   {
+    "given": "I.",
+    "family": "Anggapranat"
+   },
+   {
+    "given": "M.A.S.",
+    "family": "Wija"
+   }
+  ],
+  "title": "From Leaf to Data: A Hybrid CNN-KNN Strategy with Synthetic Augmentation for Early Detection of Robusta-Arabica Coffee Leaf Diseases",
+  "journal": "Ingenierie des Systemes d'Information",
+  "year": 2026,
+  "volume": "31",
+  "issue": "3",
+  "pages": "763-771",
+  "article": "",
+  "doi": "10.18280/isi.310310",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "yamakawa2026automation": {
+  "authors": [
+   {
+    "given": "D.I.",
+    "family": "Yamakawa"
+   },
+   {
+    "given": "A.C.",
+    "family": "Patrocinio"
+   },
+   {
+    "given": "P.M.",
+    "family": "De Sousa"
+   },
+   {
+    "given": "P.H.A.",
+    "family": "Damaso De Melo"
+   }
+  ],
+  "title": "Automation of Coffee Biotic Stresses Classification Using Convolutional Neural Networks and Image Preprocessing Techniques",
+  "journal": "Revista de Informatica Teorica e Aplicada",
+  "year": 2026,
+  "volume": "33",
+  "issue": "2",
+  "pages": "89-97",
+  "article": "",
+  "doi": "10.22456/2175-2745.150942",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "mansouri2024deep": {
+  "authors": [
+   {
+    "given": "N.",
+    "family": "Mansouri"
+   },
+   {
+    "given": "H.",
+    "family": "Guesmi"
+   },
+   {
+    "given": "A.",
+    "family": "Alkhalil"
+   }
+  ],
+  "title": "A deep learning model for detection and classification of coffee-leaf diseases using the transfer-learning technique",
+  "journal": "International Journal of Advances in Intelligent Informatics",
+  "year": 2024,
+  "volume": "10",
+  "issue": "3",
+  "pages": "379-396",
+  "article": "",
+  "doi": "10.26555/ijain.v10i3.1573",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "thanammalindu2026deep": {
+  "authors": [
+   {
+    "given": "V.",
+    "family": "Thanammal Indu"
+   },
+   {
+    "given": "S.",
+    "family": "Suja Priyadharsini"
+   }
+  ],
+  "title": "Deep Residual Squeeze Excited Region Convolutional Network: A Robust Deep Learning Framework for Precision Agriculture and Plant Disease Diagnosis",
+  "journal": "Cybernetics and Systems",
+  "year": 2026,
+  "volume": "57",
+  "issue": "7",
+  "pages": "1356-1385",
+  "article": "",
+  "doi": "10.1080/01969722.2025.2573328",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "maruthai2025hybrid": {
+  "authors": [
+   {
+    "given": "S.",
+    "family": "Maruthai"
+   },
+   {
+    "given": "R.",
+    "family": "Selvanarayanan"
+   },
+   {
+    "given": "T.",
+    "family": "Thanarajan"
+   },
+   {
+    "given": "S.",
+    "family": "Rajendran"
+   }
+  ],
+  "title": "Hybrid vision GNNs based early detection and protection against pest diseases in coffee plants",
+  "journal": "Scientific Reports",
+  "year": 2025,
+  "volume": "15",
+  "issue": "1",
+  "pages": "",
+  "article": "11778",
+  "doi": "10.1038/s41598-025-96523-4",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "mehta2025effresvit": {
+  "authors": [
+   {
+    "given": "B.",
+    "family": "Mehta"
+   },
+   {
+    "given": "S.",
+    "family": "Bharany"
+   },
+   {
+    "given": "D.H.",
+    "family": "Elkamchouchi"
+   },
+   {
+    "given": "A.U.",
+    "family": "Rehman"
+   },
+   {
+    "given": "R.",
+    "family": "Singh"
+   },
+   {
+    "given": "S.H.",
+    "family": "Adem"
+   }
+  ],
+  "title": "EffResViT-SE FusionNet: A Hybrid Deep Learning Framework for Accurate Classification of Coffee Leaf Diseases",
+  "journal": "Food Science and Nutrition",
+  "year": 2025,
+  "volume": "13",
+  "issue": "12",
+  "pages": "",
+  "article": "e71311",
+  "doi": "10.1002/fsn3.71311",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "puspita2025robusta": {
+  "authors": [
+   {
+    "given": "D.",
+    "family": "Puspita"
+   },
+   {
+    "given": "I.R.",
+    "family": "Padya"
+   },
+   {
+    "given": "F.",
+    "family": "Putrawansyah"
+   }
+  ],
+  "title": "Robusta Coffee Disease Classification Using Optimized MobileNetV3 and DenseNet169",
+  "journal": "Ingenierie des Systemes d'Information",
+  "year": 2025,
+  "volume": "30",
+  "issue": "11",
+  "pages": "2917-2928",
+  "article": "",
+  "doi": "10.18280/isi.301110",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "gobinath2026enhancing": {
+  "authors": [
+   {
+    "given": "P.",
+    "family": "Gobinath"
+   }
+  ],
+  "title": "Enhancing Coffee LEAF Disease Detection with RMFA-CNN: A Real-Time Multi-Feature Deep Learning Framework",
+  "journal": "Journal of Theoretical and Applied Information Technology",
+  "year": 2026,
+  "volume": "104",
+  "issue": "9",
+  "pages": "377-390",
+  "article": "",
+  "doi": "10.5281/zenodo.20253119",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "baht2025hybrid": {
+  "authors": [
+   {
+    "given": "N.",
+    "family": "Baht"
+   },
+   {
+    "given": "E.",
+    "family": "Domínguez"
+   }
+  ],
+  "title": "A Hybrid Model of Transfer Learning and Convolutional Neural Networks for Accurate Coffee Leaf Miner (CLM) Classification",
+  "journal": "Computers, Materials and Continua",
+  "year": 2025,
+  "volume": "85",
+  "issue": "3",
+  "pages": "4441-4455",
+  "article": "",
+  "doi": "10.32604/cmc.2025.069528",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "cetiner2025detection": {
+  "authors": [
+   {
+    "given": "H.",
+    "family": "Çetiner"
+   },
+   {
+    "given": "S.",
+    "family": "Metlek"
+   }
+  ],
+  "title": "ABC+CNN-SH: Detection of peruvian coffea leaf diseases with a new hybrid classification algorithm based on ABC optimization and CNN",
+  "journal": "Computers and Electronics in Agriculture",
+  "year": 2025,
+  "volume": "239",
+  "issue": "",
+  "pages": "",
+  "article": "111114",
+  "doi": "10.1016/j.compag.2025.111114",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "fragoso2025coffee": {
+  "authors": [
+   {
+    "given": "J.",
+    "family": "Fragoso"
+   },
+   {
+    "given": "C.",
+    "family": "Silva"
+   },
+   {
+    "given": "T.",
+    "family": "Paixão"
+   },
+   {
+    "given": "A.B.",
+    "family": "Alvarez"
+   },
+   {
+    "given": "O.C.",
+    "family": "Júnior"
+   },
+   {
+    "given": "R.",
+    "family": "Florez"
+   },
+   {
+    "given": "F.",
+    "family": "Palomino-Quispe"
+   },
+   {
+    "given": "L.G.",
+    "family": "Savian"
+   },
+   {
+    "given": "P.A.",
+    "family": "Trazzi"
+   }
+  ],
+  "title": "Coffee-Leaf Diseases and Pests Detection Based on YOLO Models",
+  "journal": "Applied Sciences",
+  "year": 2025,
+  "volume": "15",
+  "issue": "9",
+  "pages": "",
+  "article": "5040",
+  "doi": "10.3390/app15095040",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "abuhayi2025hybrid": {
+  "authors": [
+   {
+    "given": "B.M.",
+    "family": "Abuhayi"
+   },
+   {
+    "given": "A.",
+    "family": "Hajdu"
+   }
+  ],
+  "title": "A Hybrid Compact Convolutional Transformer with Bilateral Filtering for Coffee Berry Disease Classification",
+  "journal": "Sensors",
+  "year": 2025,
+  "volume": "25",
+  "issue": "13",
+  "pages": "",
+  "article": "3926",
+  "doi": "10.3390/s25133926",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "santamaria2026automatic": {
+  "authors": [
+   {
+    "given": "J.C.",
+    "family": "Santa-María"
+   },
+   {
+    "given": "C.",
+    "family": "Rodríguez"
+   }
+  ],
+  "title": "Automatic detection of coffee leaf diseases through pattern recognition",
+  "journal": "Revista Cientifica de Sistemas e Informatica",
+  "year": 2026,
+  "volume": "6",
+  "issue": "1",
+  "pages": "",
+  "article": "e1349",
+  "doi": "10.51252/rcsi.v6i1.1349",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "alhazmi2026explainable": {
+  "authors": [
+   {
+    "given": "M.H.",
+    "family": "Alhazmi"
+   }
+  ],
+  "title": "An explainable AI framework (XAI-CoffeeNet) with deep learning and vision transformers for Saudi coffee disease recognition and severity assessment",
+  "journal": "Smart Agricultural Technology",
+  "year": 2026,
+  "volume": "14",
+  "issue": "",
+  "pages": "",
+  "article": "102259",
+  "doi": "10.1016/j.atech.2026.102259",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "arif2025detection": {
+  "authors": [
+   {
+    "given": "A.",
+    "family": "Arif"
+   },
+   {
+    "given": "F.",
+    "family": "Putrawansyah"
+   },
+   {
+    "given": "I.",
+    "family": "Jangcik"
+   }
+  ],
+  "title": "Detection of Coffee Leaf Diseases Using Lightweight Deep Learning: A Comparative Study of EfficientNet-B0 and Vision Transformer",
+  "journal": "Ingenierie des Systemes d'Information",
+  "year": 2025,
+  "volume": "30",
+  "issue": "9",
+  "pages": "2393-2404",
+  "article": "",
+  "doi": "10.18280/isi.300915",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "singh2024coffee": {
+  "authors": [
+   {
+    "given": "M.K.",
+    "family": "Singh"
+   },
+   {
+    "given": "A.",
+    "family": "Kumar"
+   }
+  ],
+  "title": "Coffee Leaf Disease Classification by Using a Hybrid Deep Convolution Neural Network",
+  "journal": "SN Computer Science",
+  "year": 2024,
+  "volume": "5",
+  "issue": "5",
+  "pages": "",
+  "article": "618",
+  "doi": "10.1007/s42979-024-02960-9",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "chavarro2024convnext": {
+  "authors": [
+   {
+    "given": "A.",
+    "family": "Chavarro"
+   },
+   {
+    "given": "D.",
+    "family": "Renza"
+   },
+   {
+    "given": "E.",
+    "family": "Moya-Albor"
+   }
+  ],
+  "title": "ConvNext as a Basis for Interpretability in Coffee Leaf Rust Classification",
+  "journal": "Mathematics",
+  "year": 2024,
+  "volume": "12",
+  "issue": "17",
+  "pages": "",
+  "article": "2668",
+  "doi": "10.3390/math12172668",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "baht2025detection": {
+  "authors": [
+   {
+    "given": "N.",
+    "family": "Baht"
+   },
+   {
+    "given": "E.",
+    "family": "Dominguez"
+   },
+   {
+    "given": "S.",
+    "family": "Aljumaili"
+   }
+  ],
+  "title": "Detection of coffee leaf disease and identification using deep learning",
+  "journal": "PeerJ Computer Science",
+  "year": 2025,
+  "volume": "11",
+  "issue": "",
+  "pages": "",
+  "article": "e3172",
+  "doi": "10.7717/peerj-cs.3172",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "ardah2025robust": {
+  "authors": [
+   {
+    "given": "H.",
+    "family": "Ardah"
+   },
+   {
+    "given": "M.",
+    "family": "Alrahhal"
+   },
+   {
+    "given": "W.M.",
+    "family": "Abd-Elhafiez"
+   },
+   {
+    "given": "D.",
+    "family": "Trabay"
+   }
+  ],
+  "title": "Robust coffee plant disease classification using deep learning and advanced feature engineering techniques",
+  "journal": "PeerJ Computer Science",
+  "year": 2025,
+  "volume": "11",
+  "issue": "",
+  "pages": "",
+  "article": "e3386",
+  "doi": "10.7717/peerj-cs.3386",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "ao2025deep": {
+  "authors": [
+   {
+    "given": "C.",
+    "family": "Ao"
+   },
+   {
+    "given": "G.-J.",
+    "family": "Kim"
+   },
+   {
+    "given": "M.-S.",
+    "family": "Kwan"
+   }
+  ],
+  "title": "A Deep Learning Approach for Coffee Leaf Disease Classification with Centroid-Based Loss Optimization",
+  "journal": "Tehnicki Vjesnik",
+  "year": 2025,
+  "volume": "32",
+  "issue": "6",
+  "pages": "2205-2216",
+  "article": "",
+  "doi": "10.17559/tv-20241209002180",
+  "source": "scopus",
+  "constructo": "C4",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "novanti2025modification": {
+  "authors": [
+   {
+    "given": "A.I.",
+    "family": "Novanti"
+   },
+   {
+    "given": "A.",
+    "family": "Harjoko"
+   }
+  ],
+  "title": "Modification of C-Grabcut for Segmentation and Classification of Coffee Leaf Diseases in Complex Backgrounds",
+  "journal": "International Journal of Advanced Computer Science and Applications",
+  "year": 2025,
+  "volume": "16",
+  "issue": "3",
+  "pages": "283-291",
+  "article": "",
+  "doi": "10.14569/ijacsa.2025.0160328",
+  "source": "scopus",
+  "constructo": "C5",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "sultana2025generalized": {
+  "authors": [
+   {
+    "given": "N.",
+    "family": "Sultana"
+   },
+   {
+    "given": "S.",
+    "family": "Sharmin"
+   },
+   {
+    "given": "M.S.",
+    "family": "Uddin"
+   }
+  ],
+  "title": "A generalized leaf disease recognition of various crops and vegetables through computer vision and machine learning",
+  "journal": "Neural Computing and Applications",
+  "year": 2025,
+  "volume": "37",
+  "issue": "25",
+  "pages": "21069-21089",
+  "article": "",
+  "doi": "10.1007/s00521-025-11382-4",
+  "source": "scopus",
+  "constructo": "C5",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "alfrhan2026hierarchical": {
+  "authors": [
+   {
+    "given": "L.A.",
+    "family": "AlFrhan"
+   },
+   {
+    "given": "A.",
+    "family": "Almaleh"
+   }
+  ],
+  "title": "A Hierarchical Deep Learning Framework for Coffee Leaf Disease Detection and Visible Severity Classification Under Saudi Arabian Field Conditions",
+  "journal": "Applied Sciences",
+  "year": 2026,
+  "volume": "16",
+  "issue": "12",
+  "pages": "",
+  "article": "6109",
+  "doi": "10.3390/app16126109",
+  "source": "scopus",
+  "constructo": "C5",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "masgoventura2026image": {
+  "authors": [
+   {
+    "given": "H.K.",
+    "family": "Masgo Ventura"
+   },
+   {
+    "given": "C.M.",
+    "family": "Vergaray Jauregui"
+   },
+   {
+    "given": "I.",
+    "family": "Maldonado Ramírez"
+   },
+   {
+    "given": "R.C.",
+    "family": "Santa Cruz Acosta"
+   },
+   {
+    "given": "W.",
+    "family": "Ruiz Camacho"
+   },
+   {
+    "given": "J.E.",
+    "family": "Suarez Rivadeneira"
+   },
+   {
+    "given": "R.",
+    "family": "Pérez Astonitas"
+   },
+   {
+    "given": "F.",
+    "family": "Velayarce Vallejos"
+   },
+   {
+    "given": "E.",
+    "family": "Morales-Rojas"
+   }
+  ],
+  "title": "Image classification-based system for disease diagnosis in coffee crops: A case study in the province of Rodriguez de Mendoza, northern Peru",
+  "journal": "Forest Science and Technology",
+  "year": 2026,
+  "volume": "22",
+  "issue": "3",
+  "pages": "485-495",
+  "article": "",
+  "doi": "10.1080/21580103.2025.2611524",
+  "source": "scopus",
+  "constructo": "C7",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "zhang2026cdms": {
+  "authors": [
+   {
+    "given": "X.",
+    "family": "Zhang"
+   },
+   {
+    "given": "G.",
+    "family": "Xu"
+   },
+   {
+    "given": "Y.",
+    "family": "Li"
+   },
+   {
+    "given": "Y.",
+    "family": "Wang"
+   },
+   {
+    "given": "D.",
+    "family": "Zuo"
+   }
+  ],
+  "title": "CDMS-YOLO: An Enhanced YOLOv11 Model with Gated Channel Attention and Dynamic Multiscale Optimization for Coffee Leaf Disease and Pest Detection",
+  "journal": "Applied Sciences",
+  "year": 2026,
+  "volume": "16",
+  "issue": "18",
+  "pages": "",
+  "article": "9199",
+  "doi": "10.3390/app16189199",
+  "source": "scopus",
+  "constructo": "C7",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "awis2026smart": {
+  "authors": [
+   {
+    "given": "G.C.",
+    "family": "Awis"
+   }
+  ],
+  "title": "Smart diagnostic tool for coffee pests and disease identification using image processing",
+  "journal": "Plant Science Today",
+  "year": 2026,
+  "volume": "13",
+  "issue": "2",
+  "pages": "",
+  "article": "",
+  "doi": "10.14719/pst.11385",
+  "source": "scopus",
+  "constructo": "C7",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "gupta2025deep": {
+  "authors": [
+   {
+    "given": "C.",
+    "family": "Gupta"
+   },
+   {
+    "given": "N.S.",
+    "family": "Gill"
+   },
+   {
+    "given": "P.",
+    "family": "Gulia"
+   },
+   {
+    "given": "S.",
+    "family": "Duhan"
+   },
+   {
+    "given": "N.",
+    "family": "Alduaiji"
+   },
+   {
+    "given": "P.K.",
+    "family": "Shukla"
+   },
+   {
+    "given": "A.",
+    "family": "Dwivedi"
+   }
+  ],
+  "title": "Deep vision in agriculture: assessing the function of YOLO in the classification of plant leaf diseases (PLDs)",
+  "journal": "BioData Mining",
+  "year": 2025,
+  "volume": "18",
+  "issue": "1",
+  "pages": "",
+  "article": "91",
+  "doi": "10.1186/s13040-025-00497-y",
+  "source": "scopus",
+  "constructo": "C7",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "hitimana2024revolutionizing": {
+  "authors": [
+   {
+    "given": "E.",
+    "family": "Hitimana"
+   },
+   {
+    "given": "M.",
+    "family": "Kuradusenge"
+   },
+   {
+    "given": "O.J.",
+    "family": "Sinayobye"
+   },
+   {
+    "given": "C.",
+    "family": "Ufitinema"
+   },
+   {
+    "given": "J.",
+    "family": "Mukamugema"
+   },
+   {
+    "given": "T.",
+    "family": "Murangira"
+   },
+   {
+    "given": "E.",
+    "family": "Masabo"
+   },
+   {
+    "given": "P.",
+    "family": "Rwibasira"
+   },
+   {
+    "given": "D.A.",
+    "family": "Ingabire"
+   },
+   {
+    "given": "S.",
+    "family": "Niyonzima"
+   },
+   {
+    "given": "G.",
+    "family": "Bajpai"
+   },
+   {
+    "given": "S.M.",
+    "family": "Mvuyekure"
+   },
+   {
+    "given": "J.",
+    "family": "Ngabonziza"
+   }
+  ],
+  "title": "Revolutionizing Coffee Farming: A Mobile App with GPS-Enabled Reporting for Rapid and Accurate On-Site Detection of Coffee Leaf Diseases Using Integrated Deep Learning",
+  "journal": "Software",
+  "year": 2024,
+  "volume": "3",
+  "issue": "2",
+  "pages": "146-168",
+  "article": "",
+  "doi": "10.3390/software3020007",
+  "source": "scopus",
+  "constructo": "C7",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "muhathir2026attention": {
+  "authors": [
+   {
+    "given": "M.",
+    "family": "Muhathir"
+   },
+   {
+    "given": "I.Y.",
+    "family": "Vajri"
+   },
+   {
+    "given": "S.S.",
+    "family": "Salqaura"
+   },
+   {
+    "given": "F.",
+    "family": "Rozi"
+   },
+   {
+    "given": "N.R.",
+    "family": "Diyanto"
+   },
+   {
+    "given": "A.H.",
+    "family": "Lubis"
+   },
+   {
+    "given": "M.A.A.",
+    "family": "Rahman"
+   },
+   {
+    "given": "R.F.",
+    "family": "Rahmat"
+   }
+  ],
+  "title": "Attention module distribution in the MobileNetV2 bottleneck blocks for coffee leaf disease classification",
+  "journal": "Smart Agricultural Technology",
+  "year": 2026,
+  "volume": "14",
+  "issue": "",
+  "pages": "",
+  "article": "102226",
+  "doi": "10.1016/j.atech.2026.102226",
+  "source": "scopus",
+  "constructo": "C7",
+  "also_scopus": true,
+  "abstract_source": "Scopus"
+ },
+ "_flujo": {
+  "excluidos_scopus_alcance": [
+   "Chilli Leaf Diseases Detection with Different Features of Original Chilli Using Region Based Convolutional Neural Network",
+   "10.1007/s10791-026-10227-5",
+   "10.1007/s13042-026-03184-4",
+   "10.1007/s10586-025-05825-9",
+   "10.3390/plants14233675",
+   "10.56578/of110305"
+  ],
+  "duplicado_scopus": [
+   "10.18280/isi.301115"
+  ],
+  "solapados_crossref": [
+   "10.3390/agriengineering7010013",
+   "10.3390/s24248018",
+   "10.1109/JSEN.2024.3498050"
+  ]
+ }
+}
