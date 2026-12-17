@@ -69,7 +69,7 @@ AUTHORS = [
          # CvLAC found on GrupLAC (Observatorio Público, COL0140622) on 2026-12-17; it lists this same ORCID.
          email="juan.escalante@tdea.edu.co", orcid="https://orcid.org/0000-0003-0754-0774",
          cvlac="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0000154136",
-         doc_type=PENDING, doc=PENDING, phone=PENDING,
+         doc_type="Cédula de ciudadanía", doc="2.000.011.164", phone="3178128415",  # given by the user, 2026-12-17
          titles=("Doctor en Educación (Universidad Pedagógica Experimental Libertador, Venezuela); magíster en Gerencia de "
                  "Recursos Humanos (Universidad Nacional Experimental Rafael María Baralt, Venezuela); administrador de "
                  "empresas agropecuarias (Universidad Nacional Experimental Sur del Lago Jesús María Semprum, Venezuela)"),
@@ -81,9 +81,10 @@ AUTHORS = [
          affil="Facultad de Ingenierías y Arquitectura, Universidad de Pamplona, Pamplona, Colombia",
          group="Grupo de Investigación en Inteligencia de Datos y Computación (GIIDAC)",
          # CvLAC found on GrupLAC (GIIDAC, COL0198711) on 2026-12-17; it links a second ORCID, 0000-0003-3615-5787.
+         # The user chose the Universidad de Pamplona ORCID below (2026-12-17).
          email="jose.chacon@unipamplona.edu.co", orcid="https://orcid.org/0000-0002-6582-3142",
          cvlac="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0000014216",
-         doc_type=PENDING, doc=PENDING, phone=PENDING,
+         doc_type="Cédula de ciudadanía", doc="1.127.349.566", phone="3153964235",  # given by the user, 2026-12-17
          titles=("Doctor en Educación (Universidad Pedagógica Experimental Libertador, Venezuela); posdoctorado en Ciencia "
                  "de Datos (Universidad José Gregorio Hernández); magíster en Ciencias de la Computación, Inteligencia "
                  "Artificial (Universidad Nacional Experimental del Táchira, Venezuela); ingeniero de sistemas "
@@ -483,12 +484,17 @@ def build_author_sheets(out):
             "Correos e institucional y personal": a["email"],
             "Ha publicado recientemente Si su respuesta es positiva por favor relacione sus últimas publicaciones dos "
             "años anteriores y principalmente en revistas o adjunte CV actualizado":
-                f"{PENDING}. Perfil ORCID: {a['orcid']}" + (f". CvLAC: {a['cvlac']}" if a["cvlac"] != PENDING else ""),
+                f"{PENDING}. Perfil ORCID: {a['orcid']}",
         }
         reviewer_rects = []
         for w in list(page.widgets()):
             if w.field_name in values:
                 set_widget(w, values[w.field_name])
+            elif w.field_name == "Check Box2":  # "¿Le gustaría participar como evaluador?": No (user, 2026-12-17)
+                # the on state is named "Sí" (/S#ED), which the widget API cannot set: write /V and /AS directly
+                on = "/" + w.button_states()["normal"][-1]
+                doc.xref_set_key(w.xref, "V", on)
+                doc.xref_set_key(w.xref, "AS", on)
             elif w.field_name in ("Nombre", "Institución", "Correo electrónico"):
                 # these fields share names, so one value would repeat in the three blocks: write the text instead
                 reviewer_rects.append((w.rect, w.field_name))
