@@ -23,6 +23,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_COLOR_INDEX
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
+from docx.text.paragraph import Paragraph
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font
 from PIL import Image
@@ -35,7 +36,14 @@ sys.path.insert(0, str(REPO / "nueva_actividad" / "solucion" / "herramientas"))
 PENDING = "POR COMPLETAR"
 PROJECT = "Sistema de detección temprana de plagas y enfermedades en cultivos de café"
 SPECIES = ["Hemileia vastatrix", "Leucoptera coffeella", "Oligonychus ilicis", "Coffea arabica", "Coffea canephora"]
-SIGNATURE = REPO / "articulo" / "herramientas" / "fotos" / "firma_lisbeth_gissel_cordero_tovar.png"
+PHOTOS = REPO / "articulo" / "herramientas" / "fotos"
+# Signatures: Lisbeth's from the earlier package; Heyley's from ~/Descargas/firma.png; Escalante's and Chacón's from
+# the blocks under their names in ~/Descargas/"afiliaciones 2026_2 noviembre.docx" (user, 2026-12-17).
+
+
+def signature(a):
+    slug = re.sub(r"[^a-z]+", "_", a["name"].lower().translate(str.maketrans("áéíóúñ", "aeioun"))).strip("_")
+    return PHOTOS / f"firma_{slug}.png"
 CLAUDE_REF = [("Anthropic, “Claude Code,” asistente de inteligencia artificial generativa basado en el modelo Claude, "
                "2026. [En línea]. Disponible en: https://claude.com/claude-code", False)]
 # The representative signs and submits for all authors (user decision, 2026-12-01).
@@ -441,8 +449,20 @@ def build_license(title, out):
                 t.text = ""
             t.set("{http://www.w3.org/XML/1998/namespace}space", "preserve")
         sign._p.addprevious(block)
+        add_signature(Paragraph(block, sign._parent), signature(a))
     sign._p.getparent().remove(sign._p)
     doc.save(out / "3_Cesion_Derechos_Compromiso_Etico.docx")
+
+
+def add_signature(paragraph, path):
+    """Puts the signature image right before the "(firma digital)" label of a signature block."""
+    paragraph.paragraph_format.keep_together = True  # a block never splits across pages
+    if not path.exists():
+        return
+    label = next(r for r in paragraph._p.iter(qn("w:r")) if "(firma digital)" in "".join(t.text for t in r.iter(qn("w:t"))))
+    run = paragraph.add_run()
+    run.add_picture(str(path), height=Cm(1.4))
+    label.addprevious(run._r)
 
 
 RED = (0.8, 0, 0)
@@ -526,6 +546,8 @@ def build_ai_declaration(title, ia_uso, out):
         "Texto7": AUTHORS[1]["name"],  # investigator who signs: the representative
         "Texto13": SIGN_YEAR, "Texto14": "12", "Texto15": SIGN_DAY,
         "Texto8": AUTHORS[0]["name"], "Texto9": AUTHORS[2]["name"],
+        "Texto16": SIGN_YEAR, "Texto17": "12", "Texto18": SIGN_DAY,
+        "Texto19": SIGN_YEAR, "Texto20": "12", "Texto21": SIGN_DAY,
     }
     choices = {"Dropdown1": "Ingeniería Solidaria", "Dropdown3": SIGN_DAY, "Dropdown4": SIGN_MONTH, "Dropdown5": SIGN_YEAR}
     marks = []
@@ -548,17 +570,28 @@ def build_ai_declaration(title, ia_uso, out):
     row2 = sorted([r for r in marks if r not in row1], key=lambda r: r.x0)
     for rect in (row1[1], row2[0]):
         p0.insert_text(pymupdf.Point(rect.x0 + 4, rect.y1 - 4), "X", fontsize=12, fontname="hebo")
-    # representative's signature in the investigator block (page 1)
-    sig = [w for w in p0.widgets() if w.field_name == "FIRMA_af_image"]
-    if sig and SIGNATURE.exists():
-        rect = sig[0].rect
-        p0.delete_widget(sig[0])  # the empty image button would cover the signature
-        p0.insert_image(rect, filename=str(SIGNATURE), keep_proportion=True)
+    # signatures: investigator (representative) on page 1, co-investigators top to bottom on page 2
+    def sign(page, rect, author):
+        if signature(author).exists():
+            page.insert_image(rect, filename=str(signature(author)), keep_proportion=True)
+    boxes = []
+    for page in (p0, p1):
+        for w in [w for w in page.widgets() if w.field_name == "FIRMA_af_image"]:
+            boxes.append((page, w.rect))
+            page.delete_widget(w)  # the empty image button would cover the signature
+    boxes.sort(key=lambda pr: (pr[0].number, pr[1].y0))
+    for (page, rect), author in zip(boxes, [AUTHORS[1], AUTHORS[0], AUTHORS[2]]):
+        sign(page, rect, author)
     # the form has two co-investigator blocks; copy the second one below it for the fourth author
+    shift = 205
     block = pymupdf.Rect(72, 195, 532, 275)
-    p1.show_pdf_page(pymupdf.Rect(72, 400, 532, 480), pymupdf.open(TPL / "Declaracion_Honestidad_Creativa_IA.pdf"), 1,
+    p1.show_pdf_page(block + (0, shift, 0, shift), pymupdf.open(TPL / "Declaracion_Honestidad_Creativa_IA.pdf"), 1,
                      clip=block)
     p1.insert_textbox(pymupdf.Rect(78, 440, 230, 478), AUTHORS[3]["name"], fontsize=9, fontname="helv")
+    sign(p1, boxes[-1][1] + (0, shift, 0, shift), AUTHORS[3])
+    for name, value in (("Texto19", SIGN_YEAR), ("Texto20", "12"), ("Texto21", SIGN_DAY)):
+        rect = next(w.rect for w in p1.widgets() if w.field_name == name) + (0, shift, 0, shift)
+        p1.insert_textbox(rect + (0, 8, 0, 8), value, fontsize=9, fontname="helv", align=1)
     doc.save(out / "4_Declaracion_Honestidad_Creativa_IA.pdf", garbage=3, deflate=True)
 
 
