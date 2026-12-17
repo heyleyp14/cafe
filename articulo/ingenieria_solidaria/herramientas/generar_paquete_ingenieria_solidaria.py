@@ -109,6 +109,29 @@ REVIEWERS = [("Diego Renza", "Universidad Militar Nueva Granada", "Colombia", "d
               "jorge.aroca@mail.escuelaing.edu.co"),
              ("Ernesto Moya-Albor", "Universidad Panamericana", "México", "emoya@up.edu.mx")]
 
+# Answer to "¿Ha publicado recientemente?" (user, 2026-12-17: Parada and Cordero "no"; the co-authors from their public
+# ORCID and CvLAC records, read on 2026-12-17).
+PUBLICATIONS = {
+    "Parada": "No.",
+    "Cordero": "No.",
+    "Escalante": (
+        "Sí. 2026: «Ciencia abierta y cultura investigativa en semilleros agrarios», Praxis & Saber; «Contingent "
+        "Governance and Sustainability in Medellín's Entrepreneurship and Innovation Ecosystem», Rev. Venezolana de "
+        "Gerencia; «El Mercado Integrado Latinoamericano y la integración con México», Rev. Métodos Cuantitativos para "
+        "la Economía y la Empresa. 2025: «Inteligencia artificial en la agricultura colombiana», Ciencia y Tecnología "
+        "Agropecuaria; «Construcción de sentido de la gerencia agropecuaria ante la inteligencia artificial», Ciencia y "
+        "Tecnología Agropecuaria; «Relación entre economía social y solidaria versus pobreza para Antioquia», El Ágora "
+        "USB. Lista completa: https://orcid.org/0000-0003-0754-0774"),
+    "Chacon": (
+        "Sí. 2024: «Comprehensive Program for the Induction of Artificial Intelligence Knowledge in Secondary "
+        "Education: Case of Neural Networks, Fuzzy Logic and Image Processing», SpringerBriefs in Computer "
+        "Science, Springer Nature, pp. 45-55, doi: 10.1007/978-3-031-44131-8_5; «Impacto del aprendizaje electrónico en la alfabetización en la nueva "
+        "normalidad académica», SpringerBriefs in Computer Science, Springer Nature, pp. 349-360. CV: CvLAC "
+        "cod_rh=0000014216"),
+}
+for _a in AUTHORS:
+    _a["publications"] = PUBLICATIONS[_a["surname"]]
+
 ACK = ("Este artículo es un producto académico del proyecto «" + PROJECT + "», desarrollado en el curso Fundamentos de "
        "Computación Paralela y Distribuida del programa de Ingeniería de Sistemas de la Universidad de Pamplona, período "
        "2026-2. No contó con financiamiento externo. Los autores agradecen a los creadores de los conjuntos de datos "
@@ -503,8 +526,7 @@ def build_author_sheets(out):
             "Teléfonos de contacto oficina personal o móvil": a["phone"],
             "Correos e institucional y personal": a["email"],
             "Ha publicado recientemente Si su respuesta es positiva por favor relacione sus últimas publicaciones dos "
-            "años anteriores y principalmente en revistas o adjunte CV actualizado":
-                f"{PENDING}. Perfil ORCID: {a['orcid']}",
+            "años anteriores y principalmente en revistas o adjunte CV actualizado": a["publications"],
         }
         reviewer_rects = []
         for w in list(page.widgets()):
