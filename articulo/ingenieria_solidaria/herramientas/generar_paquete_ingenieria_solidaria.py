@@ -66,7 +66,9 @@ AUTHORS = [
     dict(name="Juan Carlos Escalante", surname="Escalante", position="Docente",
          affil=("Facultad de Ciencias Administrativas y Económicas, Tecnológico de Antioquia – Institución Universitaria, "
                 "Medellín, Colombia"), group="Grupo de Investigación Observatorio Público",
-         email="juan.escalante@tdea.edu.co", orcid="https://orcid.org/0000-0003-0754-0774", cvlac=PENDING,
+         # CvLAC found on GrupLAC (Observatorio Público, COL0140622) on 2026-12-17; it lists this same ORCID.
+         email="juan.escalante@tdea.edu.co", orcid="https://orcid.org/0000-0003-0754-0774",
+         cvlac="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0000154136",
          doc_type=PENDING, doc=PENDING, phone=PENDING,
          titles=("Doctor en Educación (Universidad Pedagógica Experimental Libertador, Venezuela); magíster en Gerencia de "
                  "Recursos Humanos (Universidad Nacional Experimental Rafael María Baralt, Venezuela); administrador de "
@@ -78,7 +80,9 @@ AUTHORS = [
     dict(name="José Gerardo Chacón Rangel", surname="Chacon", position="Docente",
          affil="Facultad de Ingenierías y Arquitectura, Universidad de Pamplona, Pamplona, Colombia",
          group="Grupo de Investigación en Inteligencia de Datos y Computación (GIIDAC)",
-         email="jose.chacon@unipamplona.edu.co", orcid="https://orcid.org/0000-0002-6582-3142", cvlac=PENDING,
+         # CvLAC found on GrupLAC (GIIDAC, COL0198711) on 2026-12-17; it links a second ORCID, 0000-0003-3615-5787.
+         email="jose.chacon@unipamplona.edu.co", orcid="https://orcid.org/0000-0002-6582-3142",
+         cvlac="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0000014216",
          doc_type=PENDING, doc=PENDING, phone=PENDING,
          titles=("Doctor en Educación (Universidad Pedagógica Experimental Libertador, Venezuela); posdoctorado en Ciencia "
                  "de Datos (Universidad José Gregorio Hernández); magíster en Ciencias de la Computación, Inteligencia "
